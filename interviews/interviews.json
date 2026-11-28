@@ -222,5 +222,33 @@
       "role": "Employment lawyer · Founder, Szadurski Law",
       "portrait": "/assets/filip-szadurski.png"
     }
+  },
+  {
+    "slug": "constantine-karbaliotis-privacy-ai-lawyer",
+    "path": "/interviews/constantine-karbaliotis-privacy-ai-lawyer/",
+    "status": "published",
+    "contentType": "interview",
+    "format": "written",
+    "video": null,
+    "headline": "Don't Sleepwalk Into Risk",
+    "seoTitle": "Interview: Constantine Karbaliotis on Privacy, AI and Client Data | The Legal Circle",
+    "metaDescription": "Constantine Karbaliotis on protecting client data and preserving legal judgment when using AI.",
+    "excerpt": "Six questions with Constantine Karbaliotis on using AI, protecting client data and preserving legal judgment.",
+    "published": "2026-11-28T16:13:46Z",
+    "modified": "2026-11-28T16:13:46Z",
+    "interviewer": {
+      "name": "Adele Salikhova",
+      "url": "https://thelegalcircle.ca/about/adele-salikhova/"
+    },
+    "author": {
+      "name": "Adele Salikhova",
+      "type": "Person",
+      "url": "https://thelegalcircle.ca/about/adele-salikhova/"
+    },
+    "guest": {
+      "name": "Constantine Karbaliotis",
+      "role": "Privacy and AI lawyer · Counsel at nNovation LLP",
+      "portrait": "/assets/constantine-karbaliotis.png"
+    }
   }
 ]
