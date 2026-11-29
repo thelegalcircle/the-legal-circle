@@ -1,5 +1,737 @@
 [
   {
+    "slug": "tenth-circuit-human-verification-filings-rule-2027",
+    "headline": "Tenth Circuit requires human verification of court filings",
+    "seoTitle": "Tenth Circuit Requires Human Verification of Filings",
+    "metaDescription": "A Tenth Circuit rule effective January 1, 2027 requires human verification of filings, whether or not artificial intelligence helped prepare them.",
+    "excerpt": "Adopted local rule - effective January 1, 2027. A lawyer’s signature will carry an explicit human-verification certification under the Tenth Circuit’s revised local rules. The requirement applies whether a filing was drafted with artificial intelligence, conventional software or no automated assistance at all.",
+    "contentType": "analysis",
+    "category": "AI & Technology",
+    "jurisdiction": "United States",
+    "tags": [
+      {
+        "name": "Tenth Circuit human verification rule",
+        "slug": "tenth-circuit-human-verification-rule"
+      },
+      {
+        "name": "Rule 46.5",
+        "slug": "rule-46-5"
+      },
+      {
+        "name": "AI legal filings",
+        "slug": "ai-legal-filings"
+      },
+      {
+        "name": "citation verification",
+        "slug": "citation-verification"
+      },
+      {
+        "name": "appellate practice",
+        "slug": "appellate-practice"
+      }
+    ],
+    "related": [],
+    "status": "published",
+    "author": {
+      "name": "The Legal Circle",
+      "type": "Organization",
+      "url": "https://thelegalcircle.ca/editorial/"
+    },
+    "published": "2026-11-29T18:32:12Z",
+    "modified": "2026-11-29T18:32:12Z",
+    "featuredImage": {
+      "url": "/assets/the-legal-circle-social-card.png",
+      "alt": "The Legal Circle - Connect. Contribute. Grow.",
+      "width": 1200,
+      "height": 630,
+      "showInArticle": false
+    },
+    "social": {
+      "title": "Tenth Circuit requires human verification of court filings",
+      "description": "A Tenth Circuit rule effective January 1, 2027 requires human verification of filings, whether or not artificial intelligence helped prepare them.",
+      "image": "/assets/the-legal-circle-social-card.png"
+    },
+    "correctionNote": "",
+    "primaryKeyword": "Tenth Circuit human verification rule",
+    "secondaryKeywords": [
+      "Rule 46.5",
+      "AI legal filings",
+      "citation verification",
+      "appellate practice"
+    ]
+  },
+  {
+    "slug": "foodrise-aarhus-costs-protection-uk-supreme-court",
+    "headline": "UK Supreme Court defines the boundary of environmental costs protection",
+    "seoTitle": "Foodrise Ruling Defines Aarhus Costs Protection",
+    "metaDescription": "The UK Supreme Court rejected Foodrise’s claim to Aarhus costs protection, focusing on the environmental purpose of the legal provision relied on.",
+    "excerpt": "Supreme Court judgment - costs protection. An environmental consequence does not, by itself, make a judicial review eligible for Aarhus costs protection. The UK Supreme Court has unanimously rejected Foodrise’s attempt to obtain that protection in its challenge concerning UK-Australia trade regulations.",
+    "contentType": "analysis",
+    "category": "Legal Developments",
+    "jurisdiction": "United Kingdom",
+    "tags": [
+      {
+        "name": "Foodrise Aarhus costs protection",
+        "slug": "foodrise-aarhus-costs-protection"
+      },
+      {
+        "name": "environmental judicial review",
+        "slug": "environmental-judicial-review"
+      },
+      {
+        "name": "litigation costs",
+        "slug": "litigation-costs"
+      },
+      {
+        "name": "UK Supreme Court",
+        "slug": "uk-supreme-court"
+      },
+      {
+        "name": "UK Australia trade",
+        "slug": "uk-australia-trade"
+      }
+    ],
+    "related": [],
+    "status": "published",
+    "author": {
+      "name": "The Legal Circle",
+      "type": "Organization",
+      "url": "https://thelegalcircle.ca/editorial/"
+    },
+    "published": "2026-11-29T18:32:12Z",
+    "modified": "2026-11-29T18:32:12Z",
+    "featuredImage": {
+      "url": "/assets/the-legal-circle-social-card.png",
+      "alt": "The Legal Circle - Connect. Contribute. Grow.",
+      "width": 1200,
+      "height": 630,
+      "showInArticle": false
+    },
+    "social": {
+      "title": "UK Supreme Court defines the boundary of environmental costs protection",
+      "description": "The UK Supreme Court rejected Foodrise’s claim to Aarhus costs protection, focusing on the environmental purpose of the legal provision relied on.",
+      "image": "/assets/the-legal-circle-social-card.png"
+    },
+    "correctionNote": "",
+    "primaryKeyword": "Foodrise Aarhus costs protection",
+    "secondaryKeywords": [
+      "environmental judicial review",
+      "litigation costs",
+      "UK Supreme Court",
+      "UK Australia trade"
+    ]
+  },
+  {
+    "slug": "end-cage-age-eu-court-updated-timetable",
+    "headline": "End the Cage Age ruling requires a timetable, not a farming ban",
+    "seoTitle": "End the Cage Age: EU Court Requires Updated Timetable",
+    "metaDescription": "The General Court found the Commission failed to update its End the Cage Age timetable. The judgment does not impose a cage-farming ban.",
+    "excerpt": "General Court judgment - timetable obligation. The European Commission cannot leave an expired timetable unchanged while maintaining its intention to act on a European citizens’ initiative. That is the procedural result of the General Court’s November 25 ruling in the End the Cage Age case.",
+    "contentType": "analysis",
+    "category": "Legal Developments",
+    "jurisdiction": "European Union",
+    "tags": [
+      {
+        "name": "End the Cage Age judgment",
+        "slug": "end-the-cage-age-judgment"
+      },
+      {
+        "name": "European citizens initiative",
+        "slug": "european-citizens-initiative"
+      },
+      {
+        "name": "Commission failure to act",
+        "slug": "commission-failure-to-act"
+      },
+      {
+        "name": "EU animal welfare",
+        "slug": "eu-animal-welfare"
+      },
+      {
+        "name": "T-151/24",
+        "slug": "t-151-24"
+      }
+    ],
+    "related": [],
+    "status": "published",
+    "author": {
+      "name": "The Legal Circle",
+      "type": "Organization",
+      "url": "https://thelegalcircle.ca/editorial/"
+    },
+    "published": "2026-11-29T18:32:12Z",
+    "modified": "2026-11-29T18:32:12Z",
+    "featuredImage": {
+      "url": "/assets/the-legal-circle-social-card.png",
+      "alt": "The Legal Circle - Connect. Contribute. Grow.",
+      "width": 1200,
+      "height": 630,
+      "showInArticle": false
+    },
+    "social": {
+      "title": "End the Cage Age ruling requires a timetable, not a farming ban",
+      "description": "The General Court found the Commission failed to update its End the Cage Age timetable. The judgment does not impose a cage-farming ban.",
+      "image": "/assets/the-legal-circle-social-card.png"
+    },
+    "correctionNote": "",
+    "primaryKeyword": "End the Cage Age judgment",
+    "secondaryKeywords": [
+      "European citizens initiative",
+      "Commission failure to act",
+      "EU animal welfare",
+      "T-151/24"
+    ]
+  },
+  {
+    "slug": "eu-advocate-general-russia-legal-advice-sanctions",
+    "headline": "EU court adviser backs restrictions on legal advice to Russian entities",
+    "seoTitle": "EU Adviser Backs Russia Legal-Advice Restrictions",
+    "metaDescription": "An EU Advocate General recommends dismissing appeals against legal-advice sanctions. The opinion is nonbinding and the Court has yet to rule.",
+    "excerpt": "Nonbinding Advocate General opinions - appeals pending. An EU court adviser has recommended rejecting appeals against restrictions on specified legal advisory services to the Russian government and entities established in Russia. The recommendation is not a judgment.",
+    "contentType": "analysis",
+    "category": "Legal Developments",
+    "jurisdiction": "European Union",
+    "tags": [
+      {
+        "name": "EU legal advice sanctions Russia",
+        "slug": "eu-legal-advice-sanctions-russia"
+      },
+      {
+        "name": "Advocate General Medina",
+        "slug": "advocate-general-medina"
+      },
+      {
+        "name": "professional secrecy",
+        "slug": "professional-secrecy"
+      },
+      {
+        "name": "sanctions compliance",
+        "slug": "sanctions-compliance"
+      },
+      {
+        "name": "access to counsel",
+        "slug": "access-to-counsel"
+      }
+    ],
+    "related": [],
+    "status": "published",
+    "author": {
+      "name": "The Legal Circle",
+      "type": "Organization",
+      "url": "https://thelegalcircle.ca/editorial/"
+    },
+    "published": "2026-11-29T18:32:12Z",
+    "modified": "2026-11-29T18:32:12Z",
+    "featuredImage": {
+      "url": "/assets/the-legal-circle-social-card.png",
+      "alt": "The Legal Circle - Connect. Contribute. Grow.",
+      "width": 1200,
+      "height": 630,
+      "showInArticle": false
+    },
+    "social": {
+      "title": "EU court adviser backs restrictions on legal advice to Russian entities",
+      "description": "An EU Advocate General recommends dismissing appeals against legal-advice sanctions. The opinion is nonbinding and the Court has yet to rule.",
+      "image": "/assets/the-legal-circle-social-card.png"
+    },
+    "correctionNote": "",
+    "primaryKeyword": "EU legal advice sanctions Russia",
+    "secondaryKeywords": [
+      "Advocate General Medina",
+      "professional secrecy",
+      "sanctions compliance",
+      "access to counsel"
+    ]
+  },
+  {
+    "slug": "stenner-easement-exclusive-possession-test",
+    "headline": "UK Supreme Court changes the test for intensive easements",
+    "seoTitle": "Stenner: UK Supreme Court Changes Easement Test",
+    "metaDescription": "In Stenner, the UK Supreme Court rejected the no-reasonable-use test and focused on whether a claimed right confers exclusive possession.",
+    "excerpt": "Supreme Court judgment - easements. How much use of another owner’s land is too much for an easement? The UK Supreme Court has rejected an approach that asked whether the owner was left with any reasonable use of the affected land.",
+    "contentType": "analysis",
+    "category": "Legal Developments",
+    "jurisdiction": "United Kingdom",
+    "tags": [
+      {
+        "name": "Stenner easement ruling",
+        "slug": "stenner-easement-ruling"
+      },
+      {
+        "name": "exclusive possession",
+        "slug": "exclusive-possession"
+      },
+      {
+        "name": "ouster principle",
+        "slug": "ouster-principle"
+      },
+      {
+        "name": "property law",
+        "slug": "property-law"
+      },
+      {
+        "name": "boat storage easement",
+        "slug": "boat-storage-easement"
+      }
+    ],
+    "related": [],
+    "status": "published",
+    "author": {
+      "name": "The Legal Circle",
+      "type": "Organization",
+      "url": "https://thelegalcircle.ca/editorial/"
+    },
+    "published": "2026-11-29T18:32:12Z",
+    "modified": "2026-11-29T18:32:12Z",
+    "featuredImage": {
+      "url": "/assets/the-legal-circle-social-card.png",
+      "alt": "The Legal Circle - Connect. Contribute. Grow.",
+      "width": 1200,
+      "height": 630,
+      "showInArticle": false
+    },
+    "social": {
+      "title": "UK Supreme Court changes the test for intensive easements",
+      "description": "In Stenner, the UK Supreme Court rejected the no-reasonable-use test and focused on whether a claimed right confers exclusive possession.",
+      "image": "/assets/the-legal-circle-social-card.png"
+    },
+    "correctionNote": "",
+    "primaryKeyword": "Stenner easement ruling",
+    "secondaryKeywords": [
+      "exclusive possession",
+      "ouster principle",
+      "property law",
+      "boat storage easement"
+    ]
+  },
+  {
+    "slug": "bill-c43-budget-2026-implementation-proposed-measures",
+    "headline": "Bill C-43 starts the legislative process for Budget 2026 measures",
+    "seoTitle": "Bill C-43 Begins Budget 2026 Implementation",
+    "metaDescription": "Canada introduced Bill C-43 on November 26. The Budget 2026 implementation measures remain proposed and require parliamentary passage.",
+    "excerpt": "Bill introduced - proposed legislation. Canada has introduced the first bill to implement measures from Budget 2026. Introduction begins the legislative process; it does not make the announced measures operative law.",
+    "contentType": "analysis",
+    "category": "Legal Developments",
+    "jurisdiction": "Canada",
+    "tags": [
+      {
+        "name": "Bill C-43 Budget 2026",
+        "slug": "bill-c-43-budget-2026"
+      },
+      {
+        "name": "budget implementation bill",
+        "slug": "budget-implementation-bill"
+      },
+      {
+        "name": "Productivity Mega Deduction",
+        "slug": "productivity-mega-deduction"
+      },
+      {
+        "name": "Canadian tax proposals",
+        "slug": "canadian-tax-proposals"
+      },
+      {
+        "name": "Parliament",
+        "slug": "parliament"
+      }
+    ],
+    "related": [],
+    "status": "published",
+    "author": {
+      "name": "The Legal Circle",
+      "type": "Organization",
+      "url": "https://thelegalcircle.ca/editorial/"
+    },
+    "published": "2026-11-29T18:32:12Z",
+    "modified": "2026-11-29T18:32:12Z",
+    "featuredImage": {
+      "url": "/assets/the-legal-circle-social-card.png",
+      "alt": "The Legal Circle - Connect. Contribute. Grow.",
+      "width": 1200,
+      "height": 630,
+      "showInArticle": false
+    },
+    "social": {
+      "title": "Bill C-43 starts the legislative process for Budget 2026 measures",
+      "description": "Canada introduced Bill C-43 on November 26. The Budget 2026 implementation measures remain proposed and require parliamentary passage.",
+      "image": "/assets/the-legal-circle-social-card.png"
+    },
+    "correctionNote": "",
+    "primaryKeyword": "Bill C-43 Budget 2026",
+    "secondaryKeywords": [
+      "budget implementation bill",
+      "Productivity Mega Deduction",
+      "Canadian tax proposals",
+      "Parliament"
+    ]
+  },
+  {
+    "slug": "amazon-logistics-eu-postal-services-ruling",
+    "headline": "EU court explains when marketplace logistics can be postal services",
+    "seoTitle": "Amazon Logistics Ruling Defines EU Postal Services",
+    "metaDescription": "The CJEU says sorting, delivery organization and locker management can be postal services. Italy’s court must apply the ruling to the Amazon cases.",
+    "excerpt": "EU preliminary ruling - national proceedings continue. A company does not necessarily have to carry a parcel to be providing a postal service. The Court of Justice of the European Union has clarified how postal rules can apply to sorting, delivery organization and parcel-locker operations.",
+    "contentType": "analysis",
+    "category": "Legal Developments",
+    "jurisdiction": "European Union",
+    "tags": [
+      {
+        "name": "Amazon EU postal services ruling",
+        "slug": "amazon-eu-postal-services-ruling"
+      },
+      {
+        "name": "parcel lockers",
+        "slug": "parcel-lockers"
+      },
+      {
+        "name": "logistics authorization",
+        "slug": "logistics-authorization"
+      },
+      {
+        "name": "CJEU",
+        "slug": "cjeu"
+      },
+      {
+        "name": "marketplace fulfilment",
+        "slug": "marketplace-fulfilment"
+      }
+    ],
+    "related": [],
+    "status": "published",
+    "author": {
+      "name": "The Legal Circle",
+      "type": "Organization",
+      "url": "https://thelegalcircle.ca/editorial/"
+    },
+    "published": "2026-11-29T18:32:12Z",
+    "modified": "2026-11-29T18:32:12Z",
+    "featuredImage": {
+      "url": "/assets/the-legal-circle-social-card.png",
+      "alt": "The Legal Circle - Connect. Contribute. Grow.",
+      "width": 1200,
+      "height": 630,
+      "showInArticle": false
+    },
+    "social": {
+      "title": "EU court explains when marketplace logistics can be postal services",
+      "description": "The CJEU says sorting, delivery organization and locker management can be postal services. Italy’s court must apply the ruling to the Amazon cases.",
+      "image": "/assets/the-legal-circle-social-card.png"
+    },
+    "correctionNote": "",
+    "primaryKeyword": "Amazon EU postal services ruling",
+    "secondaryKeywords": [
+      "parcel lockers",
+      "logistics authorization",
+      "CJEU",
+      "marketplace fulfilment"
+    ]
+  },
+  {
+    "slug": "sec-iss-proxy-voting-subpoena-partial-enforcement",
+    "headline": "SEC obtains part of the investor-level voting data sought from ISS",
+    "seoTitle": "Court Partly Enforces SEC Proxy-Voting Subpoena",
+    "metaDescription": "A U.S. court ordered ISS to produce client-attributed voting data but excluded specified internal client information. The order finds no securities violation.",
+    "excerpt": "Investigative production order - partial enforcement. A U.S. federal court has partly enforced an SEC subpoena seeking proxy-voting data from Institutional Shareholder Services, while excluding specified information about the internal workings of its clients.",
+    "contentType": "analysis",
+    "category": "Legal Developments",
+    "jurisdiction": "United States",
+    "tags": [
+      {
+        "name": "SEC ISS subpoena order",
+        "slug": "sec-iss-subpoena-order"
+      },
+      {
+        "name": "proxy voting data",
+        "slug": "proxy-voting-data"
+      },
+      {
+        "name": "investor confidentiality",
+        "slug": "investor-confidentiality"
+      },
+      {
+        "name": "subpoena enforcement",
+        "slug": "subpoena-enforcement"
+      },
+      {
+        "name": "securities investigations",
+        "slug": "securities-investigations"
+      }
+    ],
+    "related": [],
+    "status": "published",
+    "author": {
+      "name": "The Legal Circle",
+      "type": "Organization",
+      "url": "https://thelegalcircle.ca/editorial/"
+    },
+    "published": "2026-11-29T18:32:12Z",
+    "modified": "2026-11-29T18:32:12Z",
+    "featuredImage": {
+      "url": "/assets/the-legal-circle-social-card.png",
+      "alt": "The Legal Circle - Connect. Contribute. Grow.",
+      "width": 1200,
+      "height": 630,
+      "showInArticle": false
+    },
+    "social": {
+      "title": "SEC obtains part of the investor-level voting data sought from ISS",
+      "description": "A U.S. court ordered ISS to produce client-attributed voting data but excluded specified internal client information. The order finds no securities violation.",
+      "image": "/assets/the-legal-circle-social-card.png"
+    },
+    "correctionNote": "",
+    "primaryKeyword": "SEC ISS subpoena order",
+    "secondaryKeywords": [
+      "proxy voting data",
+      "investor confidentiality",
+      "subpoena enforcement",
+      "securities investigations"
+    ]
+  },
+  {
+    "slug": "canada-stack-solicitor-client-privilege-relationship-evidence",
+    "headline": "Privilege claim fails without evidence of the earlier lawyer-client relationship",
+    "seoTitle": "Stack: Evidence Matters to Solicitor-Client Privilege",
+    "metaDescription": "The Federal Court of Appeal ordered production of a May email chain where later documents did not establish the earlier solicitor-client relationship.",
+    "excerpt": "Federal Court of Appeal judgment - privilege. Evidence of a lawyer-client relationship in July did not establish that the same relationship protected an email sent in May. That gap proved decisive in Canada v Stack, 2026 FCA 202.",
+    "contentType": "analysis",
+    "category": "Legal Developments",
+    "jurisdiction": "Canada",
+    "tags": [
+      {
+        "name": "Canada v Stack privilege",
+        "slug": "canada-v-stack-privilege"
+      },
+      {
+        "name": "solicitor-client relationship",
+        "slug": "solicitor-client-relationship"
+      },
+      {
+        "name": "tax litigation",
+        "slug": "tax-litigation"
+      },
+      {
+        "name": "email privilege",
+        "slug": "email-privilege"
+      },
+      {
+        "name": "2026 FCA 202",
+        "slug": "2026-fca-202"
+      }
+    ],
+    "related": [],
+    "status": "published",
+    "author": {
+      "name": "The Legal Circle",
+      "type": "Organization",
+      "url": "https://thelegalcircle.ca/editorial/"
+    },
+    "published": "2026-11-29T18:32:12Z",
+    "modified": "2026-11-29T18:32:12Z",
+    "featuredImage": {
+      "url": "/assets/the-legal-circle-social-card.png",
+      "alt": "The Legal Circle - Connect. Contribute. Grow.",
+      "width": 1200,
+      "height": 630,
+      "showInArticle": false
+    },
+    "social": {
+      "title": "Privilege claim fails without evidence of the earlier lawyer-client relationship",
+      "description": "The Federal Court of Appeal ordered production of a May email chain where later documents did not establish the earlier solicitor-client relationship.",
+      "image": "/assets/the-legal-circle-social-card.png"
+    },
+    "correctionNote": "",
+    "primaryKeyword": "Canada v Stack privilege",
+    "secondaryKeywords": [
+      "solicitor-client relationship",
+      "tax litigation",
+      "email privilege",
+      "2026 FCA 202"
+    ]
+  },
+  {
+    "slug": "eu-free-service-personal-data-payment-opinion",
+    "headline": "EU adviser says commercial use of personal data can be payment",
+    "seoTitle": "EU Adviser Questions “Free” Claims for Data-Funded Services",
+    "metaDescription": "A nonbinding EU opinion treats required personal data for commercial use as payment when assessing whether an online service can be called free.",
+    "excerpt": "Nonbinding Advocate General opinion - judgment pending. Can a service be described as free when access requires personal data for commercial exploitation? An Advocate General has advised the EU’s highest court that such an arrangement can amount to payment under unfair-commercial-practices law.",
+    "contentType": "analysis",
+    "category": "Legal Developments",
+    "jurisdiction": "European Union",
+    "tags": [
+      {
+        "name": "personal data payment free service",
+        "slug": "personal-data-payment-free-service"
+      },
+      {
+        "name": "Advocate General Medina",
+        "slug": "advocate-general-medina"
+      },
+      {
+        "name": "unfair commercial practices",
+        "slug": "unfair-commercial-practices"
+      },
+      {
+        "name": "Facebook",
+        "slug": "facebook"
+      },
+      {
+        "name": "data-funded services",
+        "slug": "data-funded-services"
+      }
+    ],
+    "related": [],
+    "status": "published",
+    "author": {
+      "name": "The Legal Circle",
+      "type": "Organization",
+      "url": "https://thelegalcircle.ca/editorial/"
+    },
+    "published": "2026-11-29T18:32:12Z",
+    "modified": "2026-11-29T18:32:12Z",
+    "featuredImage": {
+      "url": "/assets/the-legal-circle-social-card.png",
+      "alt": "The Legal Circle - Connect. Contribute. Grow.",
+      "width": 1200,
+      "height": 630,
+      "showInArticle": false
+    },
+    "social": {
+      "title": "EU adviser says commercial use of personal data can be payment",
+      "description": "A nonbinding EU opinion treats required personal data for commercial use as payment when assessing whether an online service can be called free.",
+      "image": "/assets/the-legal-circle-social-card.png"
+    },
+    "correctionNote": "",
+    "primaryKeyword": "personal data payment free service",
+    "secondaryKeywords": [
+      "Advocate General Medina",
+      "unfair commercial practices",
+      "Facebook",
+      "data-funded services"
+    ]
+  },
+  {
+    "slug": "streamz-eu-opinion-online-content-remuneration",
+    "headline": "Streamz opinion examines the limits of online remuneration rights",
+    "seoTitle": "Streamz Opinion Tests Online Content Remuneration Rules",
+    "metaDescription": "An EU adviser examined Belgium’s publisher and creator remuneration rules, identifying limits on double payment and cross-border licensing.",
+    "excerpt": "Nonbinding Advocate General opinion - judgment pending. National rules securing payment for online content must still fit within the EU’s copyright and services framework. That is the central issue examined in Advocate General Maciej Szpunar’s November 19 opinion in Streamz and Others.",
+    "contentType": "analysis",
+    "category": "Legal Developments",
+    "jurisdiction": "European Union",
+    "tags": [
+      {
+        "name": "Streamz remuneration opinion",
+        "slug": "streamz-remuneration-opinion"
+      },
+      {
+        "name": "Belgian copyright law",
+        "slug": "belgian-copyright-law"
+      },
+      {
+        "name": "online licensing",
+        "slug": "online-licensing"
+      },
+      {
+        "name": "press publishers",
+        "slug": "press-publishers"
+      },
+      {
+        "name": "authors and performers",
+        "slug": "authors-and-performers"
+      }
+    ],
+    "related": [],
+    "status": "published",
+    "author": {
+      "name": "The Legal Circle",
+      "type": "Organization",
+      "url": "https://thelegalcircle.ca/editorial/"
+    },
+    "published": "2026-11-29T18:32:12Z",
+    "modified": "2026-11-29T18:32:12Z",
+    "featuredImage": {
+      "url": "/assets/the-legal-circle-social-card.png",
+      "alt": "The Legal Circle - Connect. Contribute. Grow.",
+      "width": 1200,
+      "height": 630,
+      "showInArticle": false
+    },
+    "social": {
+      "title": "Streamz opinion examines the limits of online remuneration rights",
+      "description": "An EU adviser examined Belgium’s publisher and creator remuneration rules, identifying limits on double payment and cross-border licensing.",
+      "image": "/assets/the-legal-circle-social-card.png"
+    },
+    "correctionNote": "",
+    "primaryKeyword": "Streamz remuneration opinion",
+    "secondaryKeywords": [
+      "Belgian copyright law",
+      "online licensing",
+      "press publishers",
+      "authors and performers"
+    ]
+  },
+  {
+    "slug": "commons-ethi-26-ai-regulation-recommendations",
+    "headline": "Commons committee sets out 26 recommendations for AI regulation",
+    "seoTitle": "Commons Committee Sets Out 26 AI Recommendations",
+    "metaDescription": "A Commons committee recommends AI labelling, election transparency and privacy reform. Its report changes no law and relies largely on earlier evidence.",
+    "excerpt": "Parliamentary committee recommendations - no change in law. A House of Commons committee has set out 26 recommendations on artificial intelligence, including content labelling, election-period transparency and a review of federal legislation. The report does not itself change legal obligations.",
+    "contentType": "analysis",
+    "category": "AI & Technology",
+    "jurisdiction": "Canada",
+    "tags": [
+      {
+        "name": "Canada AI regulation committee report",
+        "slug": "canada-ai-regulation-committee-report"
+      },
+      {
+        "name": "ETHI",
+        "slug": "ethi"
+      },
+      {
+        "name": "AI content labelling",
+        "slug": "ai-content-labelling"
+      },
+      {
+        "name": "deepfake transparency",
+        "slug": "deepfake-transparency"
+      },
+      {
+        "name": "privacy reform",
+        "slug": "privacy-reform"
+      }
+    ],
+    "related": [],
+    "status": "published",
+    "author": {
+      "name": "The Legal Circle",
+      "type": "Organization",
+      "url": "https://thelegalcircle.ca/editorial/"
+    },
+    "published": "2026-11-29T18:32:12Z",
+    "modified": "2026-11-29T18:32:12Z",
+    "featuredImage": {
+      "url": "/assets/the-legal-circle-social-card.png",
+      "alt": "The Legal Circle - Connect. Contribute. Grow.",
+      "width": 1200,
+      "height": 630,
+      "showInArticle": false
+    },
+    "social": {
+      "title": "Commons committee sets out 26 recommendations for AI regulation",
+      "description": "A Commons committee recommends AI labelling, election transparency and privacy reform. Its report changes no law and relies largely on earlier evidence.",
+      "image": "/assets/the-legal-circle-social-card.png"
+    },
+    "correctionNote": "",
+    "primaryKeyword": "Canada AI regulation committee report",
+    "secondaryKeywords": [
+      "ETHI",
+      "AI content labelling",
+      "deepfake transparency",
+      "privacy reform"
+    ]
+  },
+  {
     "slug": "eu-court-edps-europol-appeal-standing",
     "headline": "EU Court Dismisses Privacy Supervisor’s Europol Appeal on Standing",
     "seoTitle": "EU Court Rejects EDPS Europol Appeal on Standing",
