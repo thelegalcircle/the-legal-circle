@@ -1,5 +1,7 @@
 (() => {
   'use strict';
+  const initialTitle = document.title;
+  const initialDescription = document.querySelector('meta[name="description"]').content;
   const form = document.querySelector('#unlock-form');
   const field = document.querySelector('#review-password');
   const message = document.querySelector('#unlock-message');
@@ -37,8 +39,8 @@
     } finally { button.disabled = false; }
   });
   lock.addEventListener('click', () => {
-    document.title = 'Private Interview Review | The Legal Circle';
-    document.querySelector('meta[name="description"]').content = 'Password-protected interview draft for review and approval. Not published.';
+    document.title = initialTitle;
+    document.querySelector('meta[name="description"]').content = initialDescription;
     content.replaceChildren();
     content.hidden = true;
     gate.hidden = false;
