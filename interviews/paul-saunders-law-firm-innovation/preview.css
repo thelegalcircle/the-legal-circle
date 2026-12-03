@@ -17,3 +17,6 @@
 
 .portrait-placeholder{aspect-ratio:4/5;display:grid;place-items:center;text-align:center;padding:24px;background:#f0f1e9;color:#62685d;font:14px/1.6 Arial,sans-serif}.question-context{font-size:12px;line-height:1.5;color:#62685d;margin:0 0 10px}
 .interview-newsletter{margin-top:40px;padding:32px;background:#eef2e5;border-top:2px solid #356b00}.interview-newsletter h2{font:500 32px/1.2 Georgia,serif;margin:12px 0}.interview-newsletter p{margin:0 0 18px}.newsletter-button{display:inline-flex;min-height:44px;align-items:center;gap:12px;background:#7cf000;color:#111;padding:14px 20px;font:800 13px/1.5 Arial,sans-serif;text-decoration:none}.newsletter-button:hover{background:#111;color:#fff}.interview-publisher{padding:24px 0;border-top:1px solid #c8ccc2;margin-top:32px;font:14px/1.7 Arial,sans-serif}.interview-publisher p{margin:6px 0}@media(max-width:760px){.interview-newsletter{padding:24px 16px}.interview-newsletter h2{font-size:28px}}
+
+/* The following question supplies the divider below a pull quote. */
+.pull-quote{border-bottom:0}
