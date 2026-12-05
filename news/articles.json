@@ -1,5 +1,376 @@
 [
   {
+    "slug": "openai-raw-story-alternet-standing-appeal",
+    "headline": "Publishers’ OpenAI case returns to district court on standing theory",
+    "seoTitle": "OpenAI Copyright Appeal Revives Publishers’ Standing Case",
+    "metaDescription": "The Second Circuit revived Raw Story and AlterNet’s case on a proposed pleading’s standing theory. It did not decide DMCA liability or fair use.",
+    "excerpt": "Standing appeal - judgment vacated and remanded. Raw Story and AlterNet have won another opportunity to pursue their copyright-management-information case against OpenAI. The appellate result concerns whether their proposed pleading alleges a concrete injury, not whether OpenAI is liable.",
+    "contentType": "analysis",
+    "category": "AI & Technology",
+    "jurisdiction": "United States",
+    "tags": [
+      {
+        "name": "OpenAI publishers standing appeal",
+        "slug": "openai-publishers-standing-appeal"
+      },
+      {
+        "name": "Raw Story",
+        "slug": "raw-story"
+      },
+      {
+        "name": "AlterNet",
+        "slug": "alternet"
+      },
+      {
+        "name": "copyright management information",
+        "slug": "copyright-management-information"
+      },
+      {
+        "name": "DMCA",
+        "slug": "dmca"
+      },
+      {
+        "name": "Second Circuit",
+        "slug": "second-circuit"
+      }
+    ],
+    "related": [],
+    "status": "published",
+    "author": {
+      "name": "The Legal Circle",
+      "type": "Organization",
+      "url": "https://thelegalcircle.ca/editorial/"
+    },
+    "published": "2026-12-05T17:45:14Z",
+    "modified": "2026-12-05T17:45:14Z",
+    "featuredImage": {
+      "url": "/assets/the-legal-circle-social-card.png",
+      "alt": "The Legal Circle - Connect. Contribute. Grow.",
+      "width": 1200,
+      "height": 630,
+      "showInArticle": false
+    },
+    "social": {
+      "title": "Publishers’ OpenAI case returns to district court on standing theory",
+      "description": "The Second Circuit revived Raw Story and AlterNet’s case on a proposed pleading’s standing theory. It did not decide DMCA liability or fair use.",
+      "image": "/assets/the-legal-circle-social-card.png"
+    },
+    "correctionNote": "",
+    "primaryKeyword": "OpenAI publishers standing appeal",
+    "secondaryKeywords": [
+      "Raw Story",
+      "AlterNet",
+      "copyright management information",
+      "DMCA",
+      "Second Circuit"
+    ]
+  },
+  {
+    "slug": "eu-parenthood-recognition-enhanced-cooperation-proposal",
+    "headline": "EU parenthood proposal moves toward possible smaller-group cooperation",
+    "seoTitle": "EU Parenthood Proposal Opens Smaller-Group Route",
+    "metaDescription": "EU ministers recorded no unanimity on parenthood recognition. At least nine states could seek enhanced cooperation, but no new regime is adopted.",
+    "excerpt": "Possible enhanced cooperation - proposal pending. A proposed EU system for recognizing parenthood across borders may now move forward among a smaller group of countries. It has not become a new recognition regime.",
+    "contentType": "analysis",
+    "category": "Legal Developments",
+    "jurisdiction": "European Union",
+    "tags": [
+      {
+        "name": "EU parenthood recognition proposal",
+        "slug": "eu-parenthood-recognition-proposal"
+      },
+      {
+        "name": "enhanced cooperation",
+        "slug": "enhanced-cooperation"
+      },
+      {
+        "name": "cross-border family law",
+        "slug": "cross-border-family-law"
+      },
+      {
+        "name": "Council of the EU",
+        "slug": "council-of-the-eu"
+      },
+      {
+        "name": "parenthood continuity",
+        "slug": "parenthood-continuity"
+      }
+    ],
+    "related": [],
+    "status": "published",
+    "author": {
+      "name": "The Legal Circle",
+      "type": "Organization",
+      "url": "https://thelegalcircle.ca/editorial/"
+    },
+    "published": "2026-12-05T17:45:14Z",
+    "modified": "2026-12-05T17:45:14Z",
+    "featuredImage": {
+      "url": "/assets/the-legal-circle-social-card.png",
+      "alt": "The Legal Circle - Connect. Contribute. Grow.",
+      "width": 1200,
+      "height": 630,
+      "showInArticle": false
+    },
+    "social": {
+      "title": "EU parenthood proposal moves toward possible smaller-group cooperation",
+      "description": "EU ministers recorded no unanimity on parenthood recognition. At least nine states could seek enhanced cooperation, but no new regime is adopted.",
+      "image": "/assets/the-legal-circle-social-card.png"
+    },
+    "correctionNote": "",
+    "primaryKeyword": "EU parenthood recognition proposal",
+    "secondaryKeywords": [
+      "enhanced cooperation",
+      "cross-border family law",
+      "Council of the EU",
+      "parenthood continuity"
+    ]
+  },
+  {
+    "slug": "india-arbitration-limitation-appointment-substantive-claim",
+    "headline": "India’s Supreme Court separates arbitration’s two limitation questions",
+    "seoTitle": "India Court Separates Arbitration Limitation Objections",
+    "metaDescription": "India’s Supreme Court distinguished a late appointment application from an allegedly time-barred substantive claim, returning the latter to arbitration.",
+    "excerpt": "Supreme Court judgment - claim limitation remitted. Agreeing to the appointment of an arbitrator did not dispose of a separate objection that the underlying claim was already out of time. India’s Supreme Court has distinguished those two limitation questions in a construction arbitration.",
+    "contentType": "analysis",
+    "category": "Legal Developments",
+    "jurisdiction": "India",
+    "tags": [
+      {
+        "name": "arbitration limitation appointment substantive claim",
+        "slug": "arbitration-limitation-appointment-substantive-claim"
+      },
+      {
+        "name": "Dhanalakshmi Srinivasan",
+        "slug": "dhanalakshmi-srinivasan"
+      },
+      {
+        "name": "Supreme Court of India",
+        "slug": "supreme-court-of-india"
+      },
+      {
+        "name": "section 11",
+        "slug": "section-11"
+      },
+      {
+        "name": "arbitral award",
+        "slug": "arbitral-award"
+      }
+    ],
+    "related": [],
+    "status": "published",
+    "author": {
+      "name": "The Legal Circle",
+      "type": "Organization",
+      "url": "https://thelegalcircle.ca/editorial/"
+    },
+    "published": "2026-12-05T17:45:14Z",
+    "modified": "2026-12-05T17:45:14Z",
+    "featuredImage": {
+      "url": "/assets/the-legal-circle-social-card.png",
+      "alt": "The Legal Circle - Connect. Contribute. Grow.",
+      "width": 1200,
+      "height": 630,
+      "showInArticle": false
+    },
+    "social": {
+      "title": "India’s Supreme Court separates arbitration’s two limitation questions",
+      "description": "India’s Supreme Court distinguished a late appointment application from an allegedly time-barred substantive claim, returning the latter to arbitration.",
+      "image": "/assets/the-legal-circle-social-card.png"
+    },
+    "correctionNote": "",
+    "primaryKeyword": "arbitration limitation appointment substantive claim",
+    "secondaryKeywords": [
+      "Dhanalakshmi Srinivasan",
+      "Supreme Court of India",
+      "section 11",
+      "arbitral award"
+    ]
+  },
+  {
+    "slug": "harbor-2026-law-department-survey-ai-savings-spending",
+    "headline": "Harbor survey finds expected fee growth and limited demonstrated AI savings",
+    "seoTitle": "Harbor Survey: Firm Bills Rise, AI Savings Hard to Measure",
+    "metaDescription": "Harbor reports that 47% of surveyed departments expect higher firm spending, while 13% report demonstrated savings from outside counsel’s AI use.",
+    "excerpt": "Vendor-reported survey - April to September 2026 fieldwork. Corporate legal departments in Harbor’s latest survey expect higher outside-counsel spending, but few report demonstrated savings from their firms’ AI use. The findings raise a useful business question: what evidence will show a client that technology has improved the value of legal work?",
+    "contentType": "analysis",
+    "category": "Business & Practice Development",
+    "jurisdiction": "United States; international survey",
+    "tags": [
+      {
+        "name": "Harbor 2026 law department survey",
+        "slug": "harbor-2026-law-department-survey"
+      },
+      {
+        "name": "outside counsel spending",
+        "slug": "outside-counsel-spending"
+      },
+      {
+        "name": "legal AI savings",
+        "slug": "legal-ai-savings"
+      },
+      {
+        "name": "legal operations",
+        "slug": "legal-operations"
+      },
+      {
+        "name": "law firm value",
+        "slug": "law-firm-value"
+      }
+    ],
+    "related": [],
+    "status": "published",
+    "author": {
+      "name": "The Legal Circle",
+      "type": "Organization",
+      "url": "https://thelegalcircle.ca/editorial/"
+    },
+    "published": "2026-12-05T17:45:14Z",
+    "modified": "2026-12-05T17:45:14Z",
+    "featuredImage": {
+      "url": "/assets/the-legal-circle-social-card.png",
+      "alt": "The Legal Circle - Connect. Contribute. Grow.",
+      "width": 1200,
+      "height": 630,
+      "showInArticle": false
+    },
+    "social": {
+      "title": "Harbor survey finds expected fee growth and limited demonstrated AI savings",
+      "description": "Harbor reports that 47% of surveyed departments expect higher firm spending, while 13% report demonstrated savings from outside counsel’s AI use.",
+      "image": "/assets/the-legal-circle-social-card.png"
+    },
+    "correctionNote": "",
+    "primaryKeyword": "Harbor 2026 law department survey",
+    "secondaryKeywords": [
+      "outside counsel spending",
+      "legal AI savings",
+      "legal operations",
+      "law firm value"
+    ]
+  },
+  {
+    "slug": "scc-gct-canada-shipboard-safety-inspections-hearing",
+    "headline": "Supreme Court reserves judgment on shipboard safety inspections",
+    "seoTitle": "SCC Reserves Shipboard Safety Inspection Appeal",
+    "metaDescription": "The Supreme Court heard GCT Canada’s appeal over worker participation in vessel inspections on December 3. Judgment remains reserved in the checked docket.",
+    "excerpt": "Supreme Court hearing - judgment reserved. The Supreme Court of Canada has heard an appeal about worker participation in safety inspections aboard vessels at a British Columbia container terminal. Its decision remains reserved in the docket checked December 5.",
+    "contentType": "analysis",
+    "category": "Legal Developments",
+    "jurisdiction": "Canada",
+    "tags": [
+      {
+        "name": "GCT Canada Supreme Court safety inspections",
+        "slug": "gct-canada-supreme-court-safety-inspections"
+      },
+      {
+        "name": "Canada Labour Code",
+        "slug": "canada-labour-code"
+      },
+      {
+        "name": "Local 514",
+        "slug": "local-514"
+      },
+      {
+        "name": "third-party worksites",
+        "slug": "third-party-worksites"
+      },
+      {
+        "name": "workplace inspections",
+        "slug": "workplace-inspections"
+      }
+    ],
+    "related": [],
+    "status": "published",
+    "author": {
+      "name": "The Legal Circle",
+      "type": "Organization",
+      "url": "https://thelegalcircle.ca/editorial/"
+    },
+    "published": "2026-12-05T17:45:14Z",
+    "modified": "2026-12-05T17:45:14Z",
+    "featuredImage": {
+      "url": "/assets/the-legal-circle-social-card.png",
+      "alt": "The Legal Circle - Connect. Contribute. Grow.",
+      "width": 1200,
+      "height": 630,
+      "showInArticle": false
+    },
+    "social": {
+      "title": "Supreme Court reserves judgment on shipboard safety inspections",
+      "description": "The Supreme Court heard GCT Canada’s appeal over worker participation in vessel inspections on December 3. Judgment remains reserved in the checked docket.",
+      "image": "/assets/the-legal-circle-social-card.png"
+    },
+    "correctionNote": "",
+    "primaryKeyword": "GCT Canada Supreme Court safety inspections",
+    "secondaryKeywords": [
+      "Canada Labour Code",
+      "Local 514",
+      "third-party worksites",
+      "workplace inspections"
+    ]
+  },
+  {
+    "slug": "eu-council-firearms-trafficking-blueprints-negotiating-position",
+    "headline": "EU Council agrees negotiating position on illicit firearms offences",
+    "seoTitle": "EU Council Agrees Firearms-Trafficking Negotiating Position",
+    "metaDescription": "EU ministers agreed a negotiating position on illicit firearms offences, including digital blueprints. The directive has not been enacted.",
+    "excerpt": "Council negotiating position - proposed directive. The Council of the European Union has agreed its position for negotiations on minimum criminal-law rules for illicit firearms offences. The proposed directive is not yet law.",
+    "contentType": "analysis",
+    "category": "Legal Developments",
+    "jurisdiction": "European Union",
+    "tags": [
+      {
+        "name": "EU firearms trafficking directive proposal",
+        "slug": "eu-firearms-trafficking-directive-proposal"
+      },
+      {
+        "name": "Council negotiating mandate",
+        "slug": "council-negotiating-mandate"
+      },
+      {
+        "name": "illicit firearms",
+        "slug": "illicit-firearms"
+      },
+      {
+        "name": "digital blueprints",
+        "slug": "digital-blueprints"
+      },
+      {
+        "name": "cross-border enforcement",
+        "slug": "cross-border-enforcement"
+      }
+    ],
+    "related": [],
+    "status": "published",
+    "author": {
+      "name": "The Legal Circle",
+      "type": "Organization",
+      "url": "https://thelegalcircle.ca/editorial/"
+    },
+    "published": "2026-12-05T17:45:14Z",
+    "modified": "2026-12-05T17:45:14Z",
+    "featuredImage": {
+      "url": "/assets/the-legal-circle-social-card.png",
+      "alt": "The Legal Circle - Connect. Contribute. Grow.",
+      "width": 1200,
+      "height": 630,
+      "showInArticle": false
+    },
+    "social": {
+      "title": "EU Council agrees negotiating position on illicit firearms offences",
+      "description": "EU ministers agreed a negotiating position on illicit firearms offences, including digital blueprints. The directive has not been enacted.",
+      "image": "/assets/the-legal-circle-social-card.png"
+    },
+    "correctionNote": "",
+    "primaryKeyword": "EU firearms trafficking directive proposal",
+    "secondaryKeywords": [
+      "Council negotiating mandate",
+      "illicit firearms",
+      "digital blueprints",
+      "cross-border enforcement"
+    ]
+  },
+  {
     "slug": "lords-courts-tribunals-bill-trial-choice-appeals",
     "headline": "Lords amend criminal courts bill as debate over trial choice continues",
     "seoTitle": "Lords Amend Courts Bill on Trial Choice and Appeals",
