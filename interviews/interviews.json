@@ -250,5 +250,33 @@
       "role": "Privacy and AI lawyer · Counsel at nNovation LLP",
       "portrait": "/assets/constantine-karbaliotis.png"
     }
+  },
+  {
+    "slug": "paul-saunders-law-firm-innovation",
+    "path": "/interviews/paul-saunders-law-firm-innovation/",
+    "status": "published",
+    "contentType": "interview",
+    "format": "written",
+    "video": null,
+    "headline": "Innovation Is More Than AI - Paul Saunders",
+    "seoTitle": "Interview: Paul Saunders on Law Firm Innovation | The Legal Circle",
+    "metaDescription": "Paul Saunders on law firm innovation, strategy, pricing, client communication and building the capabilities firms need as AI changes legal work.",
+    "excerpt": "Six questions with Paul Saunders on law firm strategy, innovation, pricing and client communication.",
+    "published": "2026-12-05T17:32:09Z",
+    "modified": "2026-12-05T17:32:09Z",
+    "interviewer": {
+      "name": "Adele Salikhova",
+      "url": "https://thelegalcircle.ca/about/adele-salikhova/"
+    },
+    "author": {
+      "name": "Adele Salikhova",
+      "type": "Person",
+      "url": "https://thelegalcircle.ca/about/adele-salikhova/"
+    },
+    "guest": {
+      "name": "Paul Saunders",
+      "role": "Chief Strategy & Innovation Officer and Partner · Stewart McKelvey",
+      "portrait": "/interviews/paul-saunders-law-firm-innovation/paul-saunders.png"
+    }
   }
 ]
