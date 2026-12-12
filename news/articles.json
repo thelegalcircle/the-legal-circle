@@ -1,5 +1,645 @@
 [
   {
+    "slug": "getty-stability-ai-uk-copyright-appeal-model-weights",
+    "headline": "Getty Stability AI Copyright Appeal Dismissed in UK",
+    "seoTitle": "Getty Stability AI Copyright Appeal Dismissed in UK",
+    "metaDescription": "The UK Court of Appeal dismissed Getty's secondary copyright claim over Stable Diffusion downloads. The court did not rule on the legality of training AI.",
+    "excerpt": "The court held that electronically downloaded Stable Diffusion model weights were not tangible articles under the UK provisions Getty invoked. It also rejected Getty's argument that the weights were infringing copies.",
+    "contentType": "analysis",
+    "category": "AI & Technology",
+    "jurisdiction": "United Kingdom",
+    "tags": [
+      {
+        "name": "Getty Stability AI copyright appeal",
+        "slug": "getty-stability-ai-copyright-appeal"
+      }
+    ],
+    "related": [],
+    "status": "published",
+    "author": {
+      "name": "The Legal Circle",
+      "type": "Organization",
+      "url": "https://thelegalcircle.ca/editorial/"
+    },
+    "published": "2026-12-12T16:53:07Z",
+    "modified": "2026-12-12T16:53:07Z",
+    "featuredImage": {
+      "url": "/assets/the-legal-circle-social-card.png",
+      "alt": "The Legal Circle - Connect. Contribute. Grow.",
+      "width": 1200,
+      "height": 630,
+      "showInArticle": false
+    },
+    "social": {
+      "title": "Getty Stability AI Copyright Appeal Dismissed in UK",
+      "description": "The UK Court of Appeal dismissed Getty's secondary copyright claim over Stable Diffusion downloads. The court did not rule on the legality of training AI.",
+      "image": "/assets/the-legal-circle-social-card.png"
+    },
+    "correctionNote": "",
+    "primaryKeyword": "Getty Stability AI copyright appeal",
+    "secondaryKeywords": []
+  },
+  {
+    "slug": "eu-dma-cloud-gatekeepers-aws-microsoft-azure",
+    "headline": "AWS and Azure Designated EU Cloud Gatekeepers Under DMA",
+    "seoTitle": "AWS and Azure Designated EU Cloud Gatekeepers Under DMA",
+    "metaDescription": "The European Commission designated AWS and Azure as its first cloud gatekeepers under the DMA. Amazon and Microsoft have six months to comply.",
+    "excerpt": "The European Commission has brought Amazon Web Services and Microsoft Azure within the Digital Markets Act's gatekeeper regime, setting a six-month compliance period.",
+    "contentType": "analysis",
+    "category": "AI & Technology",
+    "jurisdiction": "European Union",
+    "tags": [
+      {
+        "name": "AWS Azure DMA gatekeeper designation",
+        "slug": "aws-azure-dma-gatekeeper-designation"
+      }
+    ],
+    "related": [],
+    "status": "published",
+    "author": {
+      "name": "The Legal Circle",
+      "type": "Organization",
+      "url": "https://thelegalcircle.ca/editorial/"
+    },
+    "published": "2026-12-12T16:53:07Z",
+    "modified": "2026-12-12T16:53:07Z",
+    "featuredImage": {
+      "url": "/assets/the-legal-circle-social-card.png",
+      "alt": "The Legal Circle - Connect. Contribute. Grow.",
+      "width": 1200,
+      "height": 630,
+      "showInArticle": false
+    },
+    "social": {
+      "title": "AWS and Azure Designated EU Cloud Gatekeepers Under DMA",
+      "description": "The European Commission designated AWS and Azure as its first cloud gatekeepers under the DMA. Amazon and Microsoft have six months to comply.",
+      "image": "/assets/the-legal-circle-social-card.png"
+    },
+    "correctionNote": "",
+    "primaryKeyword": "AWS Azure DMA gatekeeper designation",
+    "secondaryKeywords": []
+  },
+  {
+    "slug": "eu-digital-euro-political-agreement-cash-safeguards",
+    "headline": "EU Digital Euro Agreement Sets Framework and Cash Rules",
+    "seoTitle": "EU Digital Euro Agreement Sets Framework and Cash Rules",
+    "metaDescription": "EU lawmakers agreed on a possible digital euro and stronger cash safeguards. Formal adoption and an ECB issuance decision remain ahead.",
+    "excerpt": "The Council and Parliament reached a political deal on a framework for a possible digital euro and rules to protect access to and acceptance of euro cash.",
+    "contentType": "explainer",
+    "category": "Legal Developments",
+    "jurisdiction": "European Union",
+    "tags": [
+      {
+        "name": "EU digital euro agreement",
+        "slug": "eu-digital-euro-agreement"
+      }
+    ],
+    "related": [],
+    "status": "published",
+    "author": {
+      "name": "The Legal Circle",
+      "type": "Organization",
+      "url": "https://thelegalcircle.ca/editorial/"
+    },
+    "published": "2026-12-12T16:53:07Z",
+    "modified": "2026-12-12T16:53:07Z",
+    "featuredImage": {
+      "url": "/assets/the-legal-circle-social-card.png",
+      "alt": "The Legal Circle - Connect. Contribute. Grow.",
+      "width": 1200,
+      "height": 630,
+      "showInArticle": false
+    },
+    "social": {
+      "title": "EU Digital Euro Agreement Sets Framework and Cash Rules",
+      "description": "EU lawmakers agreed on a possible digital euro and stronger cash safeguards. Formal adoption and an ECB issuance decision remain ahead.",
+      "image": "/assets/the-legal-circle-social-card.png"
+    },
+    "correctionNote": "",
+    "primaryKeyword": "EU digital euro agreement",
+    "secondaryKeywords": []
+  },
+  {
+    "slug": "cjeu-meta-commission-keyword-information-requests",
+    "headline": "EU Court Upholds Meta Competition Information Requests",
+    "seoTitle": "EU Court Upholds Meta Competition Information Requests",
+    "metaDescription": "The EU Court of Justice upheld keyword-based document demands in two Meta competition inquiries, explaining the limits on relevance and privacy.",
+    "excerpt": "The Court of Justice rejected Meta's challenges to information requests in two Facebook competition inquiries. The decisions address investigative powers, not the competition allegations themselves.",
+    "contentType": "analysis",
+    "category": "Legal Developments",
+    "jurisdiction": "European Union",
+    "tags": [
+      {
+        "name": "Meta EU competition information requests",
+        "slug": "meta-eu-competition-information-requests"
+      }
+    ],
+    "related": [],
+    "status": "published",
+    "author": {
+      "name": "The Legal Circle",
+      "type": "Organization",
+      "url": "https://thelegalcircle.ca/editorial/"
+    },
+    "published": "2026-12-12T16:53:07Z",
+    "modified": "2026-12-12T16:53:07Z",
+    "featuredImage": {
+      "url": "/assets/the-legal-circle-social-card.png",
+      "alt": "The Legal Circle - Connect. Contribute. Grow.",
+      "width": 1200,
+      "height": 630,
+      "showInArticle": false
+    },
+    "social": {
+      "title": "EU Court Upholds Meta Competition Information Requests",
+      "description": "The EU Court of Justice upheld keyword-based document demands in two Meta competition inquiries, explaining the limits on relevance and privacy.",
+      "image": "/assets/the-legal-circle-social-card.png"
+    },
+    "correctionNote": "",
+    "primaryKeyword": "Meta EU competition information requests",
+    "secondaryKeywords": []
+  },
+  {
+    "slug": "hogan-lovells-cadwalader-cahill-proposed-combination",
+    "headline": "Hogan Lovells Cadwalader and Cahill Plan Combination",
+    "seoTitle": "Hogan Lovells Cadwalader and Cahill Plan Combination",
+    "metaDescription": "Hogan Lovells Cadwalader and Cahill announced a proposed combination on December 10. Partner votes at both firms are still required.",
+    "excerpt": "The proposed combination would bring together more than 3,400 lawyers, according to the firms. Both partnerships still need to vote.",
+    "contentType": "analysis",
+    "category": "Business & Practice Development",
+    "jurisdiction": "United States / International",
+    "tags": [
+      {
+        "name": "Hogan Lovells Cadwalader Cahill combination",
+        "slug": "hogan-lovells-cadwalader-cahill-combination"
+      }
+    ],
+    "related": [],
+    "status": "published",
+    "author": {
+      "name": "The Legal Circle",
+      "type": "Organization",
+      "url": "https://thelegalcircle.ca/editorial/"
+    },
+    "published": "2026-12-12T16:53:07Z",
+    "modified": "2026-12-12T16:53:07Z",
+    "featuredImage": {
+      "url": "/assets/the-legal-circle-social-card.png",
+      "alt": "The Legal Circle - Connect. Contribute. Grow.",
+      "width": 1200,
+      "height": 630,
+      "showInArticle": false
+    },
+    "social": {
+      "title": "Hogan Lovells Cadwalader and Cahill Plan Combination",
+      "description": "Hogan Lovells Cadwalader and Cahill announced a proposed combination on December 10. Partner votes at both firms are still required.",
+      "image": "/assets/the-legal-circle-social-card.png"
+    },
+    "correctionNote": "",
+    "primaryKeyword": "Hogan Lovells Cadwalader Cahill combination",
+    "secondaryKeywords": []
+  },
+  {
+    "slug": "canada-ei-adoption-surrogacy-benefit-december-2026",
+    "headline": "Canada EI Adoption and Surrogacy Benefit Starts December 13",
+    "seoTitle": "Canada EI Adoption and Surrogacy Benefit Starts December 13",
+    "metaDescription": "Eligible parents can claim up to 15 weeks of EI for qualifying adoption or surrogacy placements. A separate federal leave provides job protection.",
+    "excerpt": "Ottawa announced income support of up to 15 weeks for eligible parents. A separate Canada Labour Code leave can protect time away from work.",
+    "contentType": "analysis",
+    "category": "Legal Developments",
+    "jurisdiction": "Canada / Federal",
+    "tags": [
+      {
+        "name": "Canada EI adoption and surrogacy benefit",
+        "slug": "canada-ei-adoption-and-surrogacy-benefit"
+      }
+    ],
+    "related": [],
+    "status": "published",
+    "author": {
+      "name": "The Legal Circle",
+      "type": "Organization",
+      "url": "https://thelegalcircle.ca/editorial/"
+    },
+    "published": "2026-12-12T16:53:07Z",
+    "modified": "2026-12-12T16:53:07Z",
+    "featuredImage": {
+      "url": "/assets/the-legal-circle-social-card.png",
+      "alt": "The Legal Circle - Connect. Contribute. Grow.",
+      "width": 1200,
+      "height": 630,
+      "showInArticle": false
+    },
+    "social": {
+      "title": "Canada EI Adoption and Surrogacy Benefit Starts December 13",
+      "description": "Eligible parents can claim up to 15 weeks of EI for qualifying adoption or surrogacy placements. A separate federal leave provides job protection.",
+      "image": "/assets/the-legal-circle-social-card.png"
+    },
+    "correctionNote": "",
+    "primaryKeyword": "Canada EI adoption and surrogacy benefit",
+    "secondaryKeywords": []
+  },
+  {
+    "slug": "european-product-act-proposal-product-compliance-marketplaces",
+    "headline": "European Product Act Proposal Targets Online Product Enforcement",
+    "seoTitle": "European Product Act Proposal Targets Online Product Enforcement",
+    "metaDescription": "The Commission's European Product Act proposal would consolidate common compliance rules and strengthen enforcement for products sold online.",
+    "excerpt": "The draft would strengthen marketplace responsibilities, create a shared framework for digital product information and clarify obligations for refurbishers.",
+    "contentType": "analysis",
+    "category": "Legal Developments",
+    "jurisdiction": "European Union",
+    "tags": [
+      {
+        "name": "European Product Act proposal",
+        "slug": "european-product-act-proposal"
+      }
+    ],
+    "related": [],
+    "status": "published",
+    "author": {
+      "name": "The Legal Circle",
+      "type": "Organization",
+      "url": "https://thelegalcircle.ca/editorial/"
+    },
+    "published": "2026-12-12T16:53:07Z",
+    "modified": "2026-12-12T16:53:07Z",
+    "featuredImage": {
+      "url": "/assets/the-legal-circle-social-card.png",
+      "alt": "The Legal Circle - Connect. Contribute. Grow.",
+      "width": 1200,
+      "height": 630,
+      "showInArticle": false
+    },
+    "social": {
+      "title": "European Product Act Proposal Targets Online Product Enforcement",
+      "description": "The Commission's European Product Act proposal would consolidate common compliance rules and strengthen enforcement for products sold online.",
+      "image": "/assets/the-legal-circle-social-card.png"
+    },
+    "correctionNote": "",
+    "primaryKeyword": "European Product Act proposal",
+    "secondaryKeywords": []
+  },
+  {
+    "slug": "uk-ico-final-automated-decision-making-guidance-2026",
+    "headline": "UK ICO Publishes Final Automated Decision-Making Guidance",
+    "seoTitle": "UK ICO Publishes Final Automated Decision-Making Guidance",
+    "metaDescription": "The ICO's final UK GDPR guidance explains when automated decisions are significant, what counts as meaningful human input and what safeguards apply.",
+    "excerpt": "The regulator asks organizations to look beyond how they describe a system and check whether it makes significant decisions without meaningful human involvement.",
+    "contentType": "analysis",
+    "category": "AI & Technology",
+    "jurisdiction": "United Kingdom",
+    "tags": [
+      {
+        "name": "UK ICO automated decision-making guidance",
+        "slug": "uk-ico-automated-decision-making-guidance"
+      }
+    ],
+    "related": [],
+    "status": "published",
+    "author": {
+      "name": "The Legal Circle",
+      "type": "Organization",
+      "url": "https://thelegalcircle.ca/editorial/"
+    },
+    "published": "2026-12-12T16:53:07Z",
+    "modified": "2026-12-12T16:53:07Z",
+    "featuredImage": {
+      "url": "/assets/the-legal-circle-social-card.png",
+      "alt": "The Legal Circle - Connect. Contribute. Grow.",
+      "width": 1200,
+      "height": 630,
+      "showInArticle": false
+    },
+    "social": {
+      "title": "UK ICO Publishes Final Automated Decision-Making Guidance",
+      "description": "The ICO's final UK GDPR guidance explains when automated decisions are significant, what counts as meaningful human input and what safeguards apply.",
+      "image": "/assets/the-legal-circle-social-card.png"
+    },
+    "correctionNote": "",
+    "primaryKeyword": "UK ICO automated decision-making guidance",
+    "secondaryKeywords": []
+  },
+  {
+    "slug": "eu-product-liability-directive-software-december-2026",
+    "headline": "EU Product Liability Directive: The December 9 Cutoff",
+    "seoTitle": "EU Product Liability Directive: The December 9 Cutoff",
+    "metaDescription": "The EU Product Liability Directive’s December 9 cutoff changes which rules apply to software and other products. Here’s what the corrected text says.",
+    "excerpt": "The EU’s revised Product Liability Directive applies to products placed on the market or put into service from December 9, 2026. The applicable national law still needs checking.",
+    "contentType": "analysis",
+    "category": "Legal Developments",
+    "jurisdiction": "European Union",
+    "tags": [
+      {
+        "name": "EU Product Liability Directive",
+        "slug": "eu-product-liability-directive"
+      }
+    ],
+    "related": [],
+    "status": "published",
+    "author": {
+      "name": "The Legal Circle",
+      "type": "Organization",
+      "url": "https://thelegalcircle.ca/editorial/"
+    },
+    "published": "2026-12-12T16:53:07Z",
+    "modified": "2026-12-12T16:53:07Z",
+    "featuredImage": {
+      "url": "/assets/the-legal-circle-social-card.png",
+      "alt": "The Legal Circle - Connect. Contribute. Grow.",
+      "width": 1200,
+      "height": 630,
+      "showInArticle": false
+    },
+    "social": {
+      "title": "EU Product Liability Directive: The December 9 Cutoff",
+      "description": "The EU Product Liability Directive’s December 9 cutoff changes which rules apply to software and other products. Here’s what the corrected text says.",
+      "image": "/assets/the-legal-circle-social-card.png"
+    },
+    "correctionNote": "",
+    "primaryKeyword": "EU Product Liability Directive",
+    "secondaryKeywords": []
+  },
+  {
+    "slug": "us-supreme-court-arizona-voter-registration-nvra-hearing",
+    "headline": "U.S. Supreme Court Hears Arizona Voter Registration Case",
+    "seoTitle": "U.S. Supreme Court Hears Arizona Voter Registration Case",
+    "metaDescription": "The U.S. Supreme Court heard arguments on Arizona’s voter registration forms and the federal 90-day limit on systematic voter-roll removals.",
+    "excerpt": "The justices heard arguments on whether federal law limits Arizona’s citizenship documentation requirement for its own registration form and its voter-roll maintenance near federal elections.",
+    "contentType": "analysis",
+    "category": "Legal Developments",
+    "jurisdiction": "United States (Arizona)",
+    "tags": [
+      {
+        "name": "Arizona voter registration Supreme Court case",
+        "slug": "arizona-voter-registration-supreme-court-case"
+      }
+    ],
+    "related": [],
+    "status": "published",
+    "author": {
+      "name": "The Legal Circle",
+      "type": "Organization",
+      "url": "https://thelegalcircle.ca/editorial/"
+    },
+    "published": "2026-12-12T16:53:07Z",
+    "modified": "2026-12-12T16:53:07Z",
+    "featuredImage": {
+      "url": "/assets/the-legal-circle-social-card.png",
+      "alt": "The Legal Circle - Connect. Contribute. Grow.",
+      "width": 1200,
+      "height": 630,
+      "showInArticle": false
+    },
+    "social": {
+      "title": "U.S. Supreme Court Hears Arizona Voter Registration Case",
+      "description": "The U.S. Supreme Court heard arguments on Arizona’s voter registration forms and the federal 90-day limit on systematic voter-roll removals.",
+      "image": "/assets/the-legal-circle-social-card.png"
+    },
+    "correctionNote": "",
+    "primaryKeyword": "Arizona voter registration Supreme Court case",
+    "secondaryKeywords": []
+  },
+  {
+    "slug": "uk-ai-chatbots-online-safety-act-illegal-content-consultation",
+    "headline": "UK AI Chatbot Consultation: Online Safety Act Duties",
+    "seoTitle": "UK AI Chatbot Consultation: Online Safety Act Duties",
+    "metaDescription": "The UK is consulting on applying Online Safety Act illegal-content duties to more AI chatbots, including services that do not search the live web.",
+    "excerpt": "A UK consultation asks how the Online Safety Act’s illegal-content duties should apply to generative AI services that can fall outside current search and user-sharing categories.",
+    "contentType": "analysis",
+    "category": "AI & Technology",
+    "jurisdiction": "United Kingdom",
+    "tags": [
+      {
+        "name": "UK AI chatbot Online Safety Act consultation",
+        "slug": "uk-ai-chatbot-online-safety-act-consultation"
+      }
+    ],
+    "related": [],
+    "status": "published",
+    "author": {
+      "name": "The Legal Circle",
+      "type": "Organization",
+      "url": "https://thelegalcircle.ca/editorial/"
+    },
+    "published": "2026-12-12T16:53:07Z",
+    "modified": "2026-12-12T16:53:07Z",
+    "featuredImage": {
+      "url": "/assets/the-legal-circle-social-card.png",
+      "alt": "The Legal Circle - Connect. Contribute. Grow.",
+      "width": 1200,
+      "height": 630,
+      "showInArticle": false
+    },
+    "social": {
+      "title": "UK AI Chatbot Consultation: Online Safety Act Duties",
+      "description": "The UK is consulting on applying Online Safety Act illegal-content duties to more AI chatbots, including services that do not search the live web.",
+      "image": "/assets/the-legal-circle-social-card.png"
+    },
+    "correctionNote": "",
+    "primaryKeyword": "UK AI chatbot Online Safety Act consultation",
+    "secondaryKeywords": []
+  },
+  {
+    "slug": "eu-court-meta-behavioural-advertising-edpb-urgent-decision",
+    "headline": "EU court upholds Meta behavioural advertising restriction",
+    "seoTitle": "EU court upholds Meta behavioural advertising restriction",
+    "metaDescription": "The EU General Court upheld an urgent EDPB decision on how Meta could use Facebook and Instagram data for behavioural advertising across the EEA.",
+    "excerpt": "The EU General Court upheld a 2023 decision requiring Ireland’s privacy regulator to stop specific forms of Meta’s behavioural advertising data processing across the EEA.",
+    "contentType": "analysis",
+    "category": "AI & Technology",
+    "jurisdiction": "European Union",
+    "tags": [
+      {
+        "name": "Meta behavioural advertising ruling",
+        "slug": "meta-behavioural-advertising-ruling"
+      }
+    ],
+    "related": [],
+    "status": "published",
+    "author": {
+      "name": "The Legal Circle",
+      "type": "Organization",
+      "url": "https://thelegalcircle.ca/editorial/"
+    },
+    "published": "2026-12-12T16:53:07Z",
+    "modified": "2026-12-12T16:53:07Z",
+    "featuredImage": {
+      "url": "/assets/the-legal-circle-social-card.png",
+      "alt": "The Legal Circle - Connect. Contribute. Grow.",
+      "width": 1200,
+      "height": 630,
+      "showInArticle": false
+    },
+    "social": {
+      "title": "EU court upholds Meta behavioural advertising restriction",
+      "description": "The EU General Court upheld an urgent EDPB decision on how Meta could use Facebook and Instagram data for behavioural advertising across the EEA.",
+      "image": "/assets/the-legal-circle-social-card.png"
+    },
+    "correctionNote": "",
+    "primaryKeyword": "Meta behavioural advertising ruling",
+    "secondaryKeywords": []
+  },
+  {
+    "slug": "alberta-clearview-ai-privacy-order-appeal",
+    "headline": "Alberta court upholds Clearview AI privacy order",
+    "seoTitle": "Alberta court upholds Clearview AI privacy order",
+    "metaDescription": "Alberta’s Court of Appeal upheld an order requiring Clearview AI to take good-faith steps to stop processing and delete Albertans’ biometric data.",
+    "excerpt": "Alberta’s Court of Appeal held that Clearview AI’s withdrawal from the Canadian market did not put its continuing processing of Albertans’ data beyond the provincial privacy law.",
+    "contentType": "analysis",
+    "category": "AI & Technology",
+    "jurisdiction": "Canada (Alberta)",
+    "tags": [
+      {
+        "name": "Clearview AI Alberta privacy ruling",
+        "slug": "clearview-ai-alberta-privacy-ruling"
+      }
+    ],
+    "related": [],
+    "status": "published",
+    "author": {
+      "name": "The Legal Circle",
+      "type": "Organization",
+      "url": "https://thelegalcircle.ca/editorial/"
+    },
+    "published": "2026-12-12T16:53:07Z",
+    "modified": "2026-12-12T16:53:07Z",
+    "featuredImage": {
+      "url": "/assets/the-legal-circle-social-card.png",
+      "alt": "The Legal Circle - Connect. Contribute. Grow.",
+      "width": 1200,
+      "height": 630,
+      "showInArticle": false
+    },
+    "social": {
+      "title": "Alberta court upholds Clearview AI privacy order",
+      "description": "Alberta’s Court of Appeal upheld an order requiring Clearview AI to take good-faith steps to stop processing and delete Albertans’ biometric data.",
+      "image": "/assets/the-legal-circle-social-card.png"
+    },
+    "correctionNote": "",
+    "primaryKeyword": "Clearview AI Alberta privacy ruling",
+    "secondaryKeywords": []
+  },
+  {
+    "slug": "cjeu-eu-echr-accession-hearing-opinion-1-25",
+    "headline": "EU court hears revised plan to join human rights convention",
+    "seoTitle": "EU court hears revised plan to join human rights convention",
+    "metaDescription": "The CJEU heard arguments on December 7-8 over whether the revised EU accession agreement for the European Convention on Human Rights fits the EU Treaties.",
+    "excerpt": "The Court of Justice heard arguments on a revised agreement that would allow the EU itself to join the European Convention on Human Rights. Its opinion remains pending.",
+    "contentType": "analysis",
+    "category": "Legal Developments",
+    "jurisdiction": "European Union",
+    "tags": [
+      {
+        "name": "EU accession to European Convention on Human Rights",
+        "slug": "eu-accession-to-european-convention-on-human-rights"
+      }
+    ],
+    "related": [],
+    "status": "published",
+    "author": {
+      "name": "The Legal Circle",
+      "type": "Organization",
+      "url": "https://thelegalcircle.ca/editorial/"
+    },
+    "published": "2026-12-12T16:53:07Z",
+    "modified": "2026-12-12T16:53:07Z",
+    "featuredImage": {
+      "url": "/assets/the-legal-circle-social-card.png",
+      "alt": "The Legal Circle - Connect. Contribute. Grow.",
+      "width": 1200,
+      "height": 630,
+      "showInArticle": false
+    },
+    "social": {
+      "title": "EU court hears revised plan to join human rights convention",
+      "description": "The CJEU heard arguments on December 7-8 over whether the revised EU accession agreement for the European Convention on Human Rights fits the EU Treaties.",
+      "image": "/assets/the-legal-circle-social-card.png"
+    },
+    "correctionNote": "",
+    "primaryKeyword": "EU accession to European Convention on Human Rights",
+    "secondaryKeywords": []
+  },
+  {
+    "slug": "eu-general-court-rabobank-bond-trading-fine",
+    "headline": "EU court upholds Rabobank’s €26.6 million bond fine",
+    "seoTitle": "EU court upholds Rabobank’s €26.6 million bond fine",
+    "metaDescription": "The EU General Court upheld the European Commission’s €26.647 million fine against Rabobank over coordination in euro-denominated bond trading.",
+    "excerpt": "The General Court rejected Rabobank’s challenge to a European Commission decision concerning exchanges of trading information with Deutsche Bank.",
+    "contentType": "analysis",
+    "category": "Legal Developments",
+    "jurisdiction": "European Union",
+    "tags": [
+      {
+        "name": "Rabobank EU bond trading fine",
+        "slug": "rabobank-eu-bond-trading-fine"
+      }
+    ],
+    "related": [],
+    "status": "published",
+    "author": {
+      "name": "The Legal Circle",
+      "type": "Organization",
+      "url": "https://thelegalcircle.ca/editorial/"
+    },
+    "published": "2026-12-12T16:53:07Z",
+    "modified": "2026-12-12T16:53:07Z",
+    "featuredImage": {
+      "url": "/assets/the-legal-circle-social-card.png",
+      "alt": "The Legal Circle - Connect. Contribute. Grow.",
+      "width": 1200,
+      "height": 630,
+      "showInArticle": false
+    },
+    "social": {
+      "title": "EU court upholds Rabobank’s €26.6 million bond fine",
+      "description": "The EU General Court upheld the European Commission’s €26.647 million fine against Rabobank over coordination in euro-denominated bond trading.",
+      "image": "/assets/the-legal-circle-social-card.png"
+    },
+    "correctionNote": "",
+    "primaryKeyword": "Rabobank EU bond trading fine",
+    "secondaryKeywords": []
+  },
+  {
+    "slug": "us-education-department-aba-law-school-accreditor-recognition",
+    "headline": "U.S. moves to end ABA law-school accreditor recognition",
+    "seoTitle": "U.S. moves to end ABA law-school accreditor recognition",
+    "metaDescription": "The U.S. Education Department moved to end federal recognition of the ABA’s law-school accreditor. The council says it will appeal.",
+    "excerpt": "A senior U.S. education official terminated recognition of the ABA’s law-school accrediting council. An administrative appeal would stay the decision.",
+    "contentType": "analysis",
+    "category": "Business & Practice Development",
+    "jurisdiction": "United States",
+    "tags": [
+      {
+        "name": "ABA law school accreditation federal recognition",
+        "slug": "aba-law-school-accreditation-federal-recognition"
+      }
+    ],
+    "related": [],
+    "status": "published",
+    "author": {
+      "name": "The Legal Circle",
+      "type": "Organization",
+      "url": "https://thelegalcircle.ca/editorial/"
+    },
+    "published": "2026-12-12T16:53:07Z",
+    "modified": "2026-12-12T16:53:07Z",
+    "featuredImage": {
+      "url": "/assets/the-legal-circle-social-card.png",
+      "alt": "The Legal Circle - Connect. Contribute. Grow.",
+      "width": 1200,
+      "height": 630,
+      "showInArticle": false
+    },
+    "social": {
+      "title": "U.S. moves to end ABA law-school accreditor recognition",
+      "description": "The U.S. Education Department moved to end federal recognition of the ABA’s law-school accreditor. The council says it will appeal.",
+      "image": "/assets/the-legal-circle-social-card.png"
+    },
+    "correctionNote": "",
+    "primaryKeyword": "ABA law school accreditation federal recognition",
+    "secondaryKeywords": []
+  },
+  {
     "slug": "openai-raw-story-alternet-standing-appeal",
     "headline": "Publishers’ OpenAI case returns to district court on standing theory",
     "seoTitle": "OpenAI Copyright Appeal Revives Publishers’ Standing Case",
