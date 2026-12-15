@@ -1,5 +1,980 @@
 [
   {
+    "slug": "us-register-copyrights-presidential-appointment-law-2026",
+    "headline": "U.S. law changes how the Register of Copyrights is appointed",
+    "seoTitle": "U.S. Register of Copyrights Appointment Law Explained",
+    "metaDescription": "A new U.S. law transfers appointment of the Register of Copyrights to the president, subject to Senate confirmation. It does not decide AI fair use.",
+    "excerpt": "A spending law changes who selects the head of the U.S. Copyright Office, while leaving the courts to decide disputes over AI training and fair use.",
+    "contentType": "analysis",
+    "category": "AI & Technology",
+    "jurisdiction": "United States",
+    "tags": [
+      {
+        "name": "Register of Copyrights appointment",
+        "slug": "register-of-copyrights-appointment"
+      },
+      {
+        "name": "U.S. Copyright Office",
+        "slug": "u-s-copyright-office"
+      },
+      {
+        "name": "H.R. 1520",
+        "slug": "h-r-1520"
+      },
+      {
+        "name": "AI copyright",
+        "slug": "ai-copyright"
+      },
+      {
+        "name": "Senate confirmation",
+        "slug": "senate-confirmation"
+      }
+    ],
+    "related": [
+      "getty-stability-ai-uk-copyright-appeal-model-weights",
+      "openai-raw-story-alternet-standing-appeal"
+    ],
+    "status": "published",
+    "author": {
+      "name": "The Legal Circle",
+      "type": "Organization",
+      "url": "https://thelegalcircle.ca/editorial/"
+    },
+    "published": "2026-12-15T19:03:06Z",
+    "modified": "2026-12-15T19:03:06Z",
+    "featuredImage": {
+      "url": "/assets/the-legal-circle-social-card.png",
+      "alt": "The Legal Circle - Connect. Contribute. Grow.",
+      "width": 1200,
+      "height": 630,
+      "showInArticle": false
+    },
+    "social": {
+      "title": "U.S. law changes how the Register of Copyrights is appointed",
+      "description": "A new U.S. law transfers appointment of the Register of Copyrights to the president, subject to Senate confirmation. It does not decide AI fair use.",
+      "image": "/assets/the-legal-circle-social-card.png"
+    },
+    "correctionNote": "",
+    "primaryKeyword": "Register of Copyrights appointment",
+    "secondaryKeywords": [
+      "U.S. Copyright Office",
+      "H.R. 1520",
+      "AI copyright",
+      "Senate confirmation"
+    ]
+  },
+  {
+    "slug": "us-olc-withdraws-1988-census-apportionment-opinion",
+    "headline": "U.S. Justice Department withdraws its 1988 census apportionment opinion",
+    "seoTitle": "Justice Department Withdraws 1988 Census Opinion",
+    "metaDescription": "The U.S. Office of Legal Counsel withdrew its 1988 census apportionment advice without resolving who the Constitution requires the census to count.",
+    "excerpt": "The memo changes the advice Commerce can rely on. It does not establish a new population count or change how House seats are allocated.",
+    "contentType": "analysis",
+    "category": "Legal Developments",
+    "jurisdiction": "United States",
+    "tags": [
+      {
+        "name": "1988 census apportionment opinion",
+        "slug": "1988-census-apportionment-opinion"
+      },
+      {
+        "name": "Office of Legal Counsel",
+        "slug": "office-of-legal-counsel"
+      },
+      {
+        "name": "Fourteenth Amendment",
+        "slug": "fourteenth-amendment"
+      },
+      {
+        "name": "congressional apportionment",
+        "slug": "congressional-apportionment"
+      },
+      {
+        "name": "census residence criteria",
+        "slug": "census-residence-criteria"
+      }
+    ],
+    "related": [
+      "us-supreme-court-arizona-voter-registration-nvra-hearing"
+    ],
+    "status": "published",
+    "author": {
+      "name": "The Legal Circle",
+      "type": "Organization",
+      "url": "https://thelegalcircle.ca/editorial/"
+    },
+    "published": "2026-12-15T19:03:06Z",
+    "modified": "2026-12-15T19:03:06Z",
+    "featuredImage": {
+      "url": "/assets/the-legal-circle-social-card.png",
+      "alt": "The Legal Circle - Connect. Contribute. Grow.",
+      "width": 1200,
+      "height": 630,
+      "showInArticle": false
+    },
+    "social": {
+      "title": "U.S. Justice Department withdraws its 1988 census apportionment opinion",
+      "description": "The U.S. Office of Legal Counsel withdrew its 1988 census apportionment advice without resolving who the Constitution requires the census to count.",
+      "image": "/assets/the-legal-circle-social-card.png"
+    },
+    "correctionNote": "",
+    "primaryKeyword": "1988 census apportionment opinion",
+    "secondaryKeywords": [
+      "Office of Legal Counsel",
+      "Fourteenth Amendment",
+      "congressional apportionment",
+      "census residence criteria"
+    ]
+  },
+  {
+    "slug": "supreme-court-venezuela-tps-december-administrative-stay",
+    "headline": "U.S. Supreme Court issues temporary stay in Venezuela TPS case",
+    "seoTitle": "Venezuela TPS: Supreme Court Issues Temporary Stay",
+    "metaDescription": "Justice Elena Kagan temporarily stayed a district court order in the Venezuela TPS case while the Supreme Court considers a longer stay request.",
+    "excerpt": "The December 11 order sets a response deadline and leaves both the government’s longer stay request and the underlying merits unresolved.",
+    "contentType": "analysis",
+    "category": "Legal Developments",
+    "jurisdiction": "United States",
+    "tags": [
+      {
+        "name": "Venezuela TPS administrative stay",
+        "slug": "venezuela-tps-administrative-stay"
+      },
+      {
+        "name": "Temporary Protected Status",
+        "slug": "temporary-protected-status"
+      },
+      {
+        "name": "National TPS Alliance",
+        "slug": "national-tps-alliance"
+      },
+      {
+        "name": "Justice Kagan",
+        "slug": "justice-kagan"
+      },
+      {
+        "name": "Supreme Court docket 26A841",
+        "slug": "supreme-court-docket-26a841"
+      }
+    ],
+    "related": [
+      "supreme-court-immigration-administrative-closure-stay"
+    ],
+    "status": "published",
+    "author": {
+      "name": "The Legal Circle",
+      "type": "Organization",
+      "url": "https://thelegalcircle.ca/editorial/"
+    },
+    "published": "2026-12-15T19:03:06Z",
+    "modified": "2026-12-15T19:03:06Z",
+    "featuredImage": {
+      "url": "/assets/the-legal-circle-social-card.png",
+      "alt": "The Legal Circle - Connect. Contribute. Grow.",
+      "width": 1200,
+      "height": 630,
+      "showInArticle": false
+    },
+    "social": {
+      "title": "U.S. Supreme Court issues temporary stay in Venezuela TPS case",
+      "description": "Justice Elena Kagan temporarily stayed a district court order in the Venezuela TPS case while the Supreme Court considers a longer stay request.",
+      "image": "/assets/the-legal-circle-social-card.png"
+    },
+    "correctionNote": "",
+    "primaryKeyword": "Venezuela TPS administrative stay",
+    "secondaryKeywords": [
+      "Temporary Protected Status",
+      "National TPS Alliance",
+      "Justice Kagan",
+      "Supreme Court docket 26A841"
+    ]
+  },
+  {
+    "slug": "hud-mixed-status-housing-assistance-rule-postponed",
+    "headline": "U.S. judge postpones HUD housing rule for mixed-status families",
+    "seoTitle": "Court Postpones HUD Mixed-Status Housing Rule",
+    "metaDescription": "A Massachusetts federal judge postponed HUD’s December 14 housing rule for mixed-status families while the court considers summary judgment.",
+    "excerpt": "The court found that challengers were likely to show HUD’s rule conflicted with the statute governing prorated assistance.",
+    "contentType": "analysis",
+    "category": "Legal Developments",
+    "jurisdiction": "United States",
+    "tags": [
+      {
+        "name": "HUD mixed-status housing rule",
+        "slug": "hud-mixed-status-housing-rule"
+      },
+      {
+        "name": "Section 214",
+        "slug": "section-214"
+      },
+      {
+        "name": "prorated housing assistance",
+        "slug": "prorated-housing-assistance"
+      },
+      {
+        "name": "Administrative Procedure Act",
+        "slug": "administrative-procedure-act"
+      },
+      {
+        "name": "federal housing eligibility",
+        "slug": "federal-housing-eligibility"
+      }
+    ],
+    "related": [
+      "first-nations-water-housing-duty-appeals"
+    ],
+    "status": "published",
+    "author": {
+      "name": "The Legal Circle",
+      "type": "Organization",
+      "url": "https://thelegalcircle.ca/editorial/"
+    },
+    "published": "2026-12-15T19:03:06Z",
+    "modified": "2026-12-15T19:03:06Z",
+    "featuredImage": {
+      "url": "/assets/the-legal-circle-social-card.png",
+      "alt": "The Legal Circle - Connect. Contribute. Grow.",
+      "width": 1200,
+      "height": 630,
+      "showInArticle": false
+    },
+    "social": {
+      "title": "U.S. judge postpones HUD housing rule for mixed-status families",
+      "description": "A Massachusetts federal judge postponed HUD’s December 14 housing rule for mixed-status families while the court considers summary judgment.",
+      "image": "/assets/the-legal-circle-social-card.png"
+    },
+    "correctionNote": "",
+    "primaryKeyword": "HUD mixed-status housing rule",
+    "secondaryKeywords": [
+      "Section 214",
+      "prorated housing assistance",
+      "Administrative Procedure Act",
+      "federal housing eligibility"
+    ]
+  },
+  {
+    "slug": "nexstar-tegna-ninth-circuit-hold-separate-injunction",
+    "headline": "Ninth Circuit keeps Nexstar and Tegna integration on hold",
+    "seoTitle": "Ninth Circuit Upholds Nexstar-Tegna Hold-Separate Order",
+    "metaDescription": "The Ninth Circuit upheld the scope of an order blocking further Nexstar and Tegna integration while antitrust challenges proceed.",
+    "excerpt": "The appeal concerned whether a nationwide hold-separate order was too broad, not whether the acquisition ultimately violates antitrust law.",
+    "contentType": "analysis",
+    "category": "Business & Practice Development",
+    "jurisdiction": "United States",
+    "tags": [
+      {
+        "name": "Nexstar-Tegna hold-separate order",
+        "slug": "nexstar-tegna-hold-separate-order"
+      },
+      {
+        "name": "Ninth Circuit",
+        "slug": "ninth-circuit"
+      },
+      {
+        "name": "Clayton Act",
+        "slug": "clayton-act"
+      },
+      {
+        "name": "merger integration",
+        "slug": "merger-integration"
+      },
+      {
+        "name": "divestiture",
+        "slug": "divestiture"
+      }
+    ],
+    "related": [
+      "albertsons-kroger-trial-merger-regulatory-risk",
+      "uk-supreme-court-upp-divestment-compensation-appeal"
+    ],
+    "status": "published",
+    "author": {
+      "name": "The Legal Circle",
+      "type": "Organization",
+      "url": "https://thelegalcircle.ca/editorial/"
+    },
+    "published": "2026-12-15T19:03:06Z",
+    "modified": "2026-12-15T19:03:06Z",
+    "featuredImage": {
+      "url": "/assets/the-legal-circle-social-card.png",
+      "alt": "The Legal Circle - Connect. Contribute. Grow.",
+      "width": 1200,
+      "height": 630,
+      "showInArticle": false
+    },
+    "social": {
+      "title": "Ninth Circuit keeps Nexstar and Tegna integration on hold",
+      "description": "The Ninth Circuit upheld the scope of an order blocking further Nexstar and Tegna integration while antitrust challenges proceed.",
+      "image": "/assets/the-legal-circle-social-card.png"
+    },
+    "correctionNote": "",
+    "primaryKeyword": "Nexstar-Tegna hold-separate order",
+    "secondaryKeywords": [
+      "Ninth Circuit",
+      "Clayton Act",
+      "merger integration",
+      "divestiture"
+    ]
+  },
+  {
+    "slug": "india-107th-amendment-womens-seat-reservation-delimitation",
+    "headline": "India's 107th Amendment Links Women's Seat Reservation to New Electoral Boundaries",
+    "seoTitle": "India’s 107th Amendment: Women’s Seats and Delimitation",
+    "metaDescription": "India's 107th Amendment took effect December 12. The reservation for women follows a new delimitation exercise, not presidential assent alone.",
+    "excerpt": "India's new framework expands legislatures and ties the activation of reserved seats for women to the first delimitation under the amendment.",
+    "contentType": "analysis",
+    "category": "Legal Developments",
+    "jurisdiction": "India",
+    "tags": [
+      {
+        "name": "India 107th Amendment",
+        "slug": "india-107th-amendment"
+      },
+      {
+        "name": "women's seat reservation",
+        "slug": "women-s-seat-reservation"
+      },
+      {
+        "name": "India delimitation",
+        "slug": "india-delimitation"
+      },
+      {
+        "name": "Lok Sabha",
+        "slug": "lok-sabha"
+      }
+    ],
+    "related": [
+      "us-supreme-court-arizona-voter-registration-nvra-hearing",
+      "alaska-election-lawsuit-ballot-secrecy-standing"
+    ],
+    "status": "published",
+    "author": {
+      "name": "The Legal Circle",
+      "type": "Organization",
+      "url": "https://thelegalcircle.ca/editorial/"
+    },
+    "published": "2026-12-15T19:03:06Z",
+    "modified": "2026-12-15T19:03:06Z",
+    "featuredImage": {
+      "url": "/assets/the-legal-circle-social-card.png",
+      "alt": "The Legal Circle - Connect. Contribute. Grow.",
+      "width": 1200,
+      "height": 630,
+      "showInArticle": false
+    },
+    "social": {
+      "title": "India's 107th Amendment Links Women's Seat Reservation to New Electoral Boundaries",
+      "description": "India's 107th Amendment took effect December 12. The reservation for women follows a new delimitation exercise, not presidential assent alone.",
+      "image": "/assets/the-legal-circle-social-card.png"
+    },
+    "correctionNote": "",
+    "primaryKeyword": "India 107th Amendment",
+    "secondaryKeywords": [
+      "women's seat reservation",
+      "India delimitation",
+      "Lok Sabha"
+    ]
+  },
+  {
+    "slug": "canada-india-cepa-trade-negotiations-concluded",
+    "headline": "Canada and India Conclude Trade Talks. The Agreement Is Not Yet in Force",
+    "seoTitle": "Canada-India CEPA: Trade Talks Conclude, Deal Not in Force",
+    "metaDescription": "Canada and India concluded CEPA negotiations on December 12. The pact is unsigned and not in force. Here is what businesses should watch next.",
+    "excerpt": "Ottawa and New Delhi finished negotiating their proposed trade agreement. Signature, publication of the legal text and implementation are still ahead.",
+    "contentType": "analysis",
+    "category": "Legal Developments",
+    "jurisdiction": "Canada / India",
+    "tags": [
+      {
+        "name": "Canada-India CEPA",
+        "slug": "canada-india-cepa"
+      },
+      {
+        "name": "Canada-India trade agreement",
+        "slug": "canada-india-trade-agreement"
+      },
+      {
+        "name": "preferential tariffs",
+        "slug": "preferential-tariffs"
+      },
+      {
+        "name": "international trade law",
+        "slug": "international-trade-law"
+      }
+    ],
+    "related": [
+      "canadian-tariffs-lawsuit-section-338-gellert"
+    ],
+    "status": "published",
+    "author": {
+      "name": "The Legal Circle",
+      "type": "Organization",
+      "url": "https://thelegalcircle.ca/editorial/"
+    },
+    "published": "2026-12-15T19:03:06Z",
+    "modified": "2026-12-15T19:03:06Z",
+    "featuredImage": {
+      "url": "/assets/the-legal-circle-social-card.png",
+      "alt": "The Legal Circle - Connect. Contribute. Grow.",
+      "width": 1200,
+      "height": 630,
+      "showInArticle": false
+    },
+    "social": {
+      "title": "Canada and India Conclude Trade Talks. The Agreement Is Not Yet in Force",
+      "description": "Canada and India concluded CEPA negotiations on December 12. The pact is unsigned and not in force. Here is what businesses should watch next.",
+      "image": "/assets/the-legal-circle-social-card.png"
+    },
+    "correctionNote": "",
+    "primaryKeyword": "Canada-India CEPA",
+    "secondaryKeywords": [
+      "Canada-India trade agreement",
+      "preferential tariffs",
+      "international trade law"
+    ]
+  },
+  {
+    "slug": "east-potomac-park-golf-course-preliminary-injunction",
+    "headline": "U.S. Judge Orders East Potomac Golf Course to Operate During Lawsuit",
+    "seoTitle": "East Potomac Golf Course: Court Orders Interim Operation",
+    "metaDescription": "A December 12 federal injunction preserves East Potomac Park access and requires golf play by January 15. The redevelopment lawsuit continues.",
+    "excerpt": "The District of Columbia court preserved public access and required the course to operate while it reviews the federal redevelopment dispute.",
+    "contentType": "analysis",
+    "category": "Legal Developments",
+    "jurisdiction": "United States / District of Columbia",
+    "tags": [
+      {
+        "name": "East Potomac Golf Course injunction",
+        "slug": "east-potomac-golf-course-injunction"
+      },
+      {
+        "name": "preliminary injunction",
+        "slug": "preliminary-injunction"
+      },
+      {
+        "name": "federal permitting law",
+        "slug": "federal-permitting-law"
+      },
+      {
+        "name": "Administrative Procedure Act",
+        "slug": "administrative-procedure-act"
+      }
+    ],
+    "related": [
+      "taranto-steelworks-court-review-environmental-shutdown",
+      "naacp-xai-environmental-lawsuit-epa-intervention"
+    ],
+    "status": "published",
+    "author": {
+      "name": "The Legal Circle",
+      "type": "Organization",
+      "url": "https://thelegalcircle.ca/editorial/"
+    },
+    "published": "2026-12-15T19:03:06Z",
+    "modified": "2026-12-15T19:03:06Z",
+    "featuredImage": {
+      "url": "/assets/the-legal-circle-social-card.png",
+      "alt": "The Legal Circle - Connect. Contribute. Grow.",
+      "width": 1200,
+      "height": 630,
+      "showInArticle": false
+    },
+    "social": {
+      "title": "U.S. Judge Orders East Potomac Golf Course to Operate During Lawsuit",
+      "description": "A December 12 federal injunction preserves East Potomac Park access and requires golf play by January 15. The redevelopment lawsuit continues.",
+      "image": "/assets/the-legal-circle-social-card.png"
+    },
+    "correctionNote": "",
+    "primaryKeyword": "East Potomac Golf Course injunction",
+    "secondaryKeywords": [
+      "preliminary injunction",
+      "federal permitting law",
+      "Administrative Procedure Act"
+    ]
+  },
+  {
+    "slug": "dc-circuit-california-commercial-driver-licences-highway-funding",
+    "headline": "D.C. Circuit orders release of highway funds withheld from California",
+    "seoTitle": "California CDL Ruling Orders Release of Highway Funds",
+    "metaDescription": "The D.C. Circuit set aside a federal finding against California over commercial driver licences and ordered the release of withheld highway funding.",
+    "excerpt": "A federal appeals court ruled that the licensing rules in force during California’s audit did not support a funding penalty or the agency’s order to pause issuance.",
+    "contentType": "analysis",
+    "category": "Legal Developments",
+    "jurisdiction": "United States",
+    "tags": [
+      {
+        "name": "California CDL ruling",
+        "slug": "california-cdl-ruling"
+      },
+      {
+        "name": "commercial driver licences",
+        "slug": "commercial-driver-licences"
+      },
+      {
+        "name": "D.C. Circuit",
+        "slug": "d-c-circuit"
+      },
+      {
+        "name": "FMCSA",
+        "slug": "fmcsa"
+      },
+      {
+        "name": "administrative law",
+        "slug": "administrative-law"
+      }
+    ],
+    "related": [
+      "california-ballot-separation-ruling-doj-appeal",
+      "supreme-court-immigration-administrative-closure-stay"
+    ],
+    "status": "published",
+    "author": {
+      "name": "The Legal Circle",
+      "type": "Organization",
+      "url": "https://thelegalcircle.ca/editorial/"
+    },
+    "published": "2026-12-15T19:03:06Z",
+    "modified": "2026-12-15T19:03:06Z",
+    "featuredImage": {
+      "url": "/assets/the-legal-circle-social-card.png",
+      "alt": "The Legal Circle - Connect. Contribute. Grow.",
+      "width": 1200,
+      "height": 630,
+      "showInArticle": false
+    },
+    "social": {
+      "title": "D.C. Circuit orders release of highway funds withheld from California",
+      "description": "The D.C. Circuit set aside a federal finding against California over commercial driver licences and ordered the release of withheld highway funding.",
+      "image": "/assets/the-legal-circle-social-card.png"
+    },
+    "correctionNote": "",
+    "primaryKeyword": "California CDL ruling",
+    "secondaryKeywords": [
+      "commercial driver licences",
+      "D.C. Circuit",
+      "FMCSA",
+      "administrative law"
+    ]
+  },
+  {
+    "slug": "england-wales-civil-legal-aid-eligibility-thresholds-consultation",
+    "headline": "England and Wales consult on higher civil legal aid thresholds",
+    "seoTitle": "England and Wales Civil Legal Aid Thresholds Proposal",
+    "metaDescription": "England and Wales are consulting on higher civil legal aid thresholds. Separate fee regulations take effect for specified provider work in January 2027.",
+    "excerpt": "The December package addresses who qualifies for civil legal aid and what providers are paid, but the two changes are at different legal stages.",
+    "contentType": "analysis",
+    "category": "Legal Developments",
+    "jurisdiction": "England and Wales",
+    "tags": [
+      {
+        "name": "civil legal aid thresholds",
+        "slug": "civil-legal-aid-thresholds"
+      },
+      {
+        "name": "England and Wales legal aid",
+        "slug": "england-and-wales-legal-aid"
+      },
+      {
+        "name": "means testing",
+        "slug": "means-testing"
+      },
+      {
+        "name": "legal aid fees",
+        "slug": "legal-aid-fees"
+      },
+      {
+        "name": "housing and immigration legal aid",
+        "slug": "housing-and-immigration-legal-aid"
+      }
+    ],
+    "related": [
+      "england-housing-debt-legal-aid-provider-engagement",
+      "justice-committee-legal-aid-response-court-reforms"
+    ],
+    "status": "published",
+    "author": {
+      "name": "The Legal Circle",
+      "type": "Organization",
+      "url": "https://thelegalcircle.ca/editorial/"
+    },
+    "published": "2026-12-15T19:03:06Z",
+    "modified": "2026-12-15T19:03:06Z",
+    "featuredImage": {
+      "url": "/assets/the-legal-circle-social-card.png",
+      "alt": "The Legal Circle - Connect. Contribute. Grow.",
+      "width": 1200,
+      "height": 630,
+      "showInArticle": false
+    },
+    "social": {
+      "title": "England and Wales consult on higher civil legal aid thresholds",
+      "description": "England and Wales are consulting on higher civil legal aid thresholds. Separate fee regulations take effect for specified provider work in January 2027.",
+      "image": "/assets/the-legal-circle-social-card.png"
+    },
+    "correctionNote": "",
+    "primaryKeyword": "civil legal aid thresholds",
+    "secondaryKeywords": [
+      "England and Wales legal aid",
+      "means testing",
+      "legal aid fees",
+      "housing and immigration legal aid"
+    ]
+  },
+  {
+    "slug": "mark-kelly-hegseth-dc-circuit-preliminary-injunction",
+    "headline": "D.C. Circuit keeps injunction protecting Senator Mark Kelly in place",
+    "seoTitle": "Mark Kelly First Amendment Injunction Upheld",
+    "metaDescription": "A divided D.C. Circuit panel kept a preliminary injunction in place against enforcement of Mark Kelly’s military censure while his lawsuit continues.",
+    "excerpt": "The appeals court upheld an interim order blocking a letter of censure and proceedings to revisit the retired Navy captain’s rank and pay.",
+    "contentType": "analysis",
+    "category": "Legal Developments",
+    "jurisdiction": "United States",
+    "tags": [
+      {
+        "name": "Mark Kelly First Amendment injunction",
+        "slug": "mark-kelly-first-amendment-injunction"
+      },
+      {
+        "name": "Kelly v. Hegseth",
+        "slug": "kelly-v-hegseth"
+      },
+      {
+        "name": "D.C. Circuit",
+        "slug": "d-c-circuit"
+      },
+      {
+        "name": "military retirees",
+        "slug": "military-retirees"
+      },
+      {
+        "name": "preliminary injunction",
+        "slug": "preliminary-injunction"
+      }
+    ],
+    "related": [
+      "alibaba-pentagon-lobbying-restrictions-injunction",
+      "supreme-court-transgender-prisoner-injunction-kingdom"
+    ],
+    "status": "published",
+    "author": {
+      "name": "The Legal Circle",
+      "type": "Organization",
+      "url": "https://thelegalcircle.ca/editorial/"
+    },
+    "published": "2026-12-15T19:03:06Z",
+    "modified": "2026-12-15T19:03:06Z",
+    "featuredImage": {
+      "url": "/assets/the-legal-circle-social-card.png",
+      "alt": "The Legal Circle - Connect. Contribute. Grow.",
+      "width": 1200,
+      "height": 630,
+      "showInArticle": false
+    },
+    "social": {
+      "title": "D.C. Circuit keeps injunction protecting Senator Mark Kelly in place",
+      "description": "A divided D.C. Circuit panel kept a preliminary injunction in place against enforcement of Mark Kelly’s military censure while his lawsuit continues.",
+      "image": "/assets/the-legal-circle-social-card.png"
+    },
+    "correctionNote": "",
+    "primaryKeyword": "Mark Kelly First Amendment injunction",
+    "secondaryKeywords": [
+      "Kelly v. Hegseth",
+      "D.C. Circuit",
+      "military retirees",
+      "preliminary injunction"
+    ]
+  },
+  {
+    "slug": "aliexpress-dsa-fine-general-court-challenge-notices",
+    "headline": "AliExpress Fine Challenges Put EU Platform Risk Assessment Before the General Court",
+    "seoTitle": "AliExpress DSA Fine: EU Court Challenge Grounds Published",
+    "metaDescription": "EU notices set out two September challenges to the Commission's AliExpress Digital Services Act fine. The General Court has not ruled.",
+    "excerpt": "Official Journal notices describe challenges involving corporate responsibility, platform risk assessment and penalties under the DSA.",
+    "contentType": "analysis",
+    "category": "AI & Technology",
+    "jurisdiction": "European Union",
+    "tags": [
+      {
+        "name": "AliExpress DSA fine challenge",
+        "slug": "aliexpress-dsa-fine-challenge"
+      },
+      {
+        "name": "Digital Services Act",
+        "slug": "digital-services-act"
+      },
+      {
+        "name": "EU General Court",
+        "slug": "eu-general-court"
+      },
+      {
+        "name": "Alibaba group liability",
+        "slug": "alibaba-group-liability"
+      }
+    ],
+    "related": [
+      "stripchat-dsa-ruling-user-count-methodology"
+    ],
+    "status": "published",
+    "author": {
+      "name": "The Legal Circle",
+      "type": "Organization",
+      "url": "https://thelegalcircle.ca/editorial/"
+    },
+    "published": "2026-12-15T19:03:06Z",
+    "modified": "2026-12-15T19:03:06Z",
+    "featuredImage": {
+      "url": "/assets/the-legal-circle-social-card.png",
+      "alt": "The Legal Circle - Connect. Contribute. Grow.",
+      "width": 1200,
+      "height": 630,
+      "showInArticle": false
+    },
+    "social": {
+      "title": "AliExpress Fine Challenges Put EU Platform Risk Assessment Before the General Court",
+      "description": "EU notices set out two September challenges to the Commission's AliExpress Digital Services Act fine. The General Court has not ruled.",
+      "image": "/assets/the-legal-circle-social-card.png"
+    },
+    "correctionNote": "",
+    "primaryKeyword": "AliExpress DSA fine challenge",
+    "secondaryKeywords": [
+      "Digital Services Act",
+      "EU General Court",
+      "Alibaba group liability"
+    ]
+  },
+  {
+    "slug": "canada-clearwater-fnc-quota-fishing-licences-redetermination",
+    "headline": "Canada Reapproves Clearwater Transfer of Three Offshore Fishing Licences",
+    "seoTitle": "Canada Reapproves Clearwater Fishing Licence Transfer",
+    "metaDescription": "Canada reapproved three offshore fishing licences for FNC Quota after a court-ordered review that considered the Nunavut Agreement.",
+    "excerpt": "The fisheries minister approved reissuing two shrimp licences and one groundfish licence from Clearwater to Mi'kmaq-owned FNC Quota.",
+    "contentType": "analysis",
+    "category": "Legal Developments",
+    "jurisdiction": "Canada / Nunavut",
+    "tags": [
+      {
+        "name": "Clearwater fishing licence transfer",
+        "slug": "clearwater-fishing-licence-transfer"
+      },
+      {
+        "name": "FNC Quota",
+        "slug": "fnc-quota"
+      },
+      {
+        "name": "Nunavut Agreement",
+        "slug": "nunavut-agreement"
+      },
+      {
+        "name": "offshore fishing licences",
+        "slug": "offshore-fishing-licences"
+      }
+    ],
+    "related": [
+      "first-nations-water-housing-duty-appeals"
+    ],
+    "status": "published",
+    "author": {
+      "name": "The Legal Circle",
+      "type": "Organization",
+      "url": "https://thelegalcircle.ca/editorial/"
+    },
+    "published": "2026-12-15T19:03:06Z",
+    "modified": "2026-12-15T19:03:06Z",
+    "featuredImage": {
+      "url": "/assets/the-legal-circle-social-card.png",
+      "alt": "The Legal Circle - Connect. Contribute. Grow.",
+      "width": 1200,
+      "height": 630,
+      "showInArticle": false
+    },
+    "social": {
+      "title": "Canada Reapproves Clearwater Transfer of Three Offshore Fishing Licences",
+      "description": "Canada reapproved three offshore fishing licences for FNC Quota after a court-ordered review that considered the Nunavut Agreement.",
+      "image": "/assets/the-legal-circle-social-card.png"
+    },
+    "correctionNote": "",
+    "primaryKeyword": "Clearwater fishing licence transfer",
+    "secondaryKeywords": [
+      "FNC Quota",
+      "Nunavut Agreement",
+      "offshore fishing licences"
+    ]
+  },
+  {
+    "slug": "us-supreme-court-ten-commandments-classroom-certiorari-denied",
+    "headline": "U.S. Supreme Court Declines Review of Ten Commandments Classroom Cases",
+    "seoTitle": "Supreme Court Declines Ten Commandments Classroom Cases",
+    "metaDescription": "The U.S. Supreme Court declined review in Louisiana and Texas classroom-display cases without issuing a constitutional ruling on the merits.",
+    "excerpt": "Three petitions involving classroom-display mandates were denied, leaving the lower-court decisions undisturbed.",
+    "contentType": "explainer",
+    "category": "Legal Developments",
+    "jurisdiction": "United States / Louisiana and Texas",
+    "tags": [
+      {
+        "name": "Ten Commandments classroom cases",
+        "slug": "ten-commandments-classroom-cases"
+      },
+      {
+        "name": "Supreme Court certiorari denied",
+        "slug": "supreme-court-certiorari-denied"
+      },
+      {
+        "name": "Establishment Clause",
+        "slug": "establishment-clause"
+      },
+      {
+        "name": "public-school displays",
+        "slug": "public-school-displays"
+      }
+    ],
+    "related": [
+      "vabuolas-supreme-court-privacy-religious-freedom"
+    ],
+    "status": "published",
+    "author": {
+      "name": "The Legal Circle",
+      "type": "Organization",
+      "url": "https://thelegalcircle.ca/editorial/"
+    },
+    "published": "2026-12-15T19:03:06Z",
+    "modified": "2026-12-15T19:03:06Z",
+    "featuredImage": {
+      "url": "/assets/the-legal-circle-social-card.png",
+      "alt": "The Legal Circle - Connect. Contribute. Grow.",
+      "width": 1200,
+      "height": 630,
+      "showInArticle": false
+    },
+    "social": {
+      "title": "U.S. Supreme Court Declines Review of Ten Commandments Classroom Cases",
+      "description": "The U.S. Supreme Court declined review in Louisiana and Texas classroom-display cases without issuing a constitutional ruling on the merits.",
+      "image": "/assets/the-legal-circle-social-card.png"
+    },
+    "correctionNote": "",
+    "primaryKeyword": "Ten Commandments classroom cases",
+    "secondaryKeywords": [
+      "Supreme Court certiorari denied",
+      "Establishment Clause",
+      "public-school displays"
+    ]
+  },
+  {
+    "slug": "uk-cma-meta-whatsapp-ai-agents-interim-directions",
+    "headline": "UK Orders Meta to Keep WhatsApp Open to Rival AI Agents",
+    "seoTitle": "UK CMA Orders WhatsApp Access for Rival AI Agents",
+    "metaDescription": "UK competition regulators directed Meta to preserve WhatsApp access for third-party AI agents while they investigate the company's platform terms.",
+    "excerpt": "The CMA set an interim UK access rule for rival AI agents while it examines whether Meta abused a dominant position.",
+    "contentType": "analysis",
+    "category": "AI & Technology",
+    "jurisdiction": "United Kingdom",
+    "tags": [
+      {
+        "name": "WhatsApp AI agents",
+        "slug": "whatsapp-ai-agents"
+      },
+      {
+        "name": "UK CMA interim measures",
+        "slug": "uk-cma-interim-measures"
+      },
+      {
+        "name": "Meta competition investigation",
+        "slug": "meta-competition-investigation"
+      },
+      {
+        "name": "WhatsApp Business Platform",
+        "slug": "whatsapp-business-platform"
+      }
+    ],
+    "related": [
+      "google-adsense-eu-advocate-general-remand-opinion"
+    ],
+    "status": "published",
+    "author": {
+      "name": "The Legal Circle",
+      "type": "Organization",
+      "url": "https://thelegalcircle.ca/editorial/"
+    },
+    "published": "2026-12-15T19:03:06Z",
+    "modified": "2026-12-15T19:03:06Z",
+    "featuredImage": {
+      "url": "/assets/the-legal-circle-social-card.png",
+      "alt": "The Legal Circle - Connect. Contribute. Grow.",
+      "width": 1200,
+      "height": 630,
+      "showInArticle": false
+    },
+    "social": {
+      "title": "UK Orders Meta to Keep WhatsApp Open to Rival AI Agents",
+      "description": "UK competition regulators directed Meta to preserve WhatsApp access for third-party AI agents while they investigate the company's platform terms.",
+      "image": "/assets/the-legal-circle-social-card.png"
+    },
+    "correctionNote": "",
+    "primaryKeyword": "WhatsApp AI agents",
+    "secondaryKeywords": [
+      "UK CMA interim measures",
+      "Meta competition investigation",
+      "WhatsApp Business Platform"
+    ]
+  },
+  {
+    "slug": "illinois-fema-emergency-grant-conditions-summary-judgment",
+    "headline": "Federal Court Vacates Disputed Conditions on U.S. Emergency Grants",
+    "seoTitle": "Illinois v. FEMA: Judge Vacates Emergency Grant Conditions",
+    "metaDescription": "A Rhode Island federal court vacated challenged FEMA grant conditions and ordered revised funding documents for the plaintiff states and their entities.",
+    "excerpt": "A summary judgment invalidated immigration, election and discretionary-termination conditions tied to federal preparedness funding.",
+    "contentType": "analysis",
+    "category": "Legal Developments",
+    "jurisdiction": "United States / District of Rhode Island",
+    "tags": [
+      {
+        "name": "FEMA emergency grant conditions",
+        "slug": "fema-emergency-grant-conditions"
+      },
+      {
+        "name": "Illinois v FEMA",
+        "slug": "illinois-v-fema"
+      },
+      {
+        "name": "Spending Clause",
+        "slug": "spending-clause"
+      },
+      {
+        "name": "federal grant conditions",
+        "slug": "federal-grant-conditions"
+      }
+    ],
+    "related": [
+      "first-nations-water-housing-duty-appeals"
+    ],
+    "status": "published",
+    "author": {
+      "name": "The Legal Circle",
+      "type": "Organization",
+      "url": "https://thelegalcircle.ca/editorial/"
+    },
+    "published": "2026-12-15T19:03:06Z",
+    "modified": "2026-12-15T19:03:06Z",
+    "featuredImage": {
+      "url": "/assets/the-legal-circle-social-card.png",
+      "alt": "The Legal Circle - Connect. Contribute. Grow.",
+      "width": 1200,
+      "height": 630,
+      "showInArticle": false
+    },
+    "social": {
+      "title": "Federal Court Vacates Disputed Conditions on U.S. Emergency Grants",
+      "description": "A Rhode Island federal court vacated challenged FEMA grant conditions and ordered revised funding documents for the plaintiff states and their entities.",
+      "image": "/assets/the-legal-circle-social-card.png"
+    },
+    "correctionNote": "",
+    "primaryKeyword": "FEMA emergency grant conditions",
+    "secondaryKeywords": [
+      "Illinois v FEMA",
+      "Spending Clause",
+      "federal grant conditions"
+    ]
+  },
+  {
     "slug": "getty-stability-ai-uk-copyright-appeal-model-weights",
     "headline": "Getty Stability AI Copyright Appeal Dismissed in UK",
     "seoTitle": "Getty Stability AI Copyright Appeal Dismissed in UK",
