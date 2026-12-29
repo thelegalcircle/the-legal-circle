@@ -1,4 +1,75 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
-
+  <url>
+    <loc>https://thelegalcircle.ca/news/china-draft-artificial-intelligence-law-first-reading-december-28/</loc>
+    <news:news>
+      <news:publication><news:name>The Legal Circle</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-29T18:20:48Z</news:publication_date>
+      <news:title>China begins legislative review of a comprehensive artificial intelligence bill</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thelegalcircle.ca/news/ftc-pennsylvania-utah-roblox-child-safety-coppa-complaint/</loc>
+    <news:news>
+      <news:publication><news:name>The Legal Circle</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-29T18:20:48Z</news:publication_date>
+      <news:title>FTC and two states bring child-safety and privacy enforcement suit against Roblox</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thelegalcircle.ca/news/lithuania-foreign-same-sex-marriage-recognition-december-23/</loc>
+    <news:news>
+      <news:publication><news:name>The Legal Circle</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-29T18:20:48Z</news:publication_date>
+      <news:title>Lithuanian court rejects refusal to register foreign same-sex marriages on public-policy grounds</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thelegalcircle.ca/news/netherlands-meta-smart-glasses-privacy-sales-ban-december-24/</loc>
+    <news:news>
+      <news:publication><news:name>The Legal Circle</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-29T18:20:48Z</news:publication_date>
+      <news:title>Dutch court bars Meta smart-glasses sales and restricts data processing</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thelegalcircle.ca/news/singapore-megaspeed-criminal-proceeds-server-transfer-charges/</loc>
+    <news:news>
+      <news:publication><news:name>The Legal Circle</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-29T18:20:48Z</news:publication_date>
+      <news:title>Singapore charges Megaspeed over alleged transfer of Nvidia-chip servers</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thelegalcircle.ca/news/texas-tiktok-scope-act-parental-verification-partial-summary-judgment/</loc>
+    <news:news>
+      <news:publication><news:name>The Legal Circle</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-29T18:20:48Z</news:publication_date>
+      <news:title>Texas court grants partial summary judgment on TikTok parental verification</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thelegalcircle.ca/news/us-ice-detainee-locator-final-removal-orders-stay-december-24/</loc>
+    <news:news>
+      <news:publication><news:name>The Legal Circle</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-29T18:20:48Z</news:publication_date>
+      <news:title>US court orders ICE to restore detainee locator access for final removal orders</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thelegalcircle.ca/news/us-somali-refugee-removal-policy-administrative-stay-december-23/</loc>
+    <news:news>
+      <news:publication><news:name>The Legal Circle</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-29T18:20:48Z</news:publication_date>
+      <news:title>Federal court pauses US Somali refugee removal policy until January 8</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thelegalcircle.ca/news/us-supreme-court-hud-homelessness-grants-stay-application/</loc>
+    <news:news>
+      <news:publication><news:name>The Legal Circle</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-29T18:20:48Z</news:publication_date>
+      <news:title>US government asks Supreme Court to stay homelessness grant ruling</news:title>
+    </news:news>
+  </url>
 </urlset>
